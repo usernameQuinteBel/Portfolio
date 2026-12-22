@@ -3081,7 +3081,7 @@ window.addEventListener('resize',()=>{hzLen=sizeHz();onScroll();placeLine()});
 /* CV */
 const note=document.getElementById('cvNote');
 /* cv.pdf: build.py zet de links goed als het bestand bestaat; anders een duidelijke melding */
-st.cv=false;
+st.cv=true;
 if(st.cv){const d=document.getElementById('cvDl'),o=document.getElementById('cvOpen');d.href=o.href='cv.pdf';d.setAttribute('download','CV Quinte Belmans.pdf');d.removeAttribute('data-p');o.removeAttribute('data-p')}
 const noPdf=e=>{if(st.cv)return;e.preventDefault();e.stopPropagation();note.textContent='De pdf-versie volgt binnenkort. Wil je hem nu al? Mail naar quintebelmans@gmail.com.'};
 document.getElementById('cvDl').addEventListener('click',noPdf,true);document.getElementById('cvOpen').addEventListener('click',noPdf,true);
