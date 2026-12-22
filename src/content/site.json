@@ -233,125 +233,62 @@
     "C#",
     "JavaScript",
     "SQL",
-    "HTML",
-    "CSS",
-    "Bash",
-    "CircuitPython"
+    "HTML en CSS"
    ]
   },
   {
    "thema": "Web en apps",
    "items": [
     "React",
-    "Axios",
     "ASP.NET Core",
-    "Entity Framework Core",
     "Spring Boot",
-    "JPA",
-    ".NET MAUI (MVVM)",
+    ".NET MAUI",
     "Flutter",
-    "Tailwind CSS",
-    "Alpine.js",
-    "REST API's",
-    "Single-page applications"
+    "Tailwind CSS"
    ]
   },
   {
    "thema": "Data en AI",
    "items": [
-    "MySQL",
-    "MongoDB",
-    "Datamodellering (ERD)",
+    "MySQL en MongoDB",
     "Qlik Sense",
-    "Pandas",
-    "NumPy",
-    "Matplotlib",
-    "Regex en web scraping",
+    "Pandas en NumPy",
     "Machine learning",
     "Deep learning",
-    "Zoekalgoritmes",
-    "Azure AI",
-    "Microsoft Agent Framework",
-    "Chatbots met Adaptive Cards"
+    "Azure AI"
    ]
   },
   {
    "thema": "Cloud en infrastructuur",
    "items": [
     "Docker",
-    "CI/CD-pipelines",
-    "Infrastructure as Code",
-    "Azure",
-    "MongoDB Atlas",
-    "Linux (Ubuntu)",
-    "Cisco-netwerken en Packet Tracer",
-    "IPv4-adressering"
-   ]
-  },
-  {
-   "thema": "IoT en hardware",
-   "items": [
-    "Orange Pi",
-    "Raspberry Pi Pico",
-    "GPIO",
-    "PWM en SPI",
-    "Sensoren en actuatoren",
-    "Fritzing",
-    "Lasersnijden en 3D-printen"
+    "CI/CD",
+    "Git en GitHub",
+    "Linux",
+    "Netwerken (Cisco)",
+    "IoT (Raspberry Pi)"
    ]
   },
   {
    "thema": "Security",
    "items": [
-    "Pentesten (SQL injection, XSS, CSRF, SSRF)",
-    "Kwetsbaarheidsrapporten",
+    "Pentesten",
+    "SQL injection en XSS",
     "Burp Suite",
     "Kali Linux",
-    "TryHackMe",
-    "Cryptografie en hashing",
-    "Steganografie",
+    "Cryptografie",
     "Social engineering"
    ]
   },
   {
    "thema": "Ontwerp en analyse",
    "items": [
-    "Figma en FigJam",
-    "Wireframes en prototypes",
-    "User journeys",
-    "Gebruikerstesten",
-    "UX-heuristieken",
-    "Photoshop",
-    "UML (use case, class, sequence)",
-    "StarUML",
-    "Requirements en MoSCoW",
-    "Unity AR"
-   ]
-  },
-  {
-   "thema": "Business",
-   "items": [
+    "Figma",
+    "UX-onderzoek",
+    "UML",
     "BPMN",
-    "ERP",
     "SAP S/4HANA",
-    "Microsoft 365 en Power Platform",
-    "Value Proposition Design",
-    "Business Model Canvas"
-   ]
-  },
-  {
-   "thema": "Werkwijze",
-   "items": [
-    "Git en GitHub",
-    "Unit testing",
-    "Design patterns",
-    "SOLID en refactoring",
-    "Gelaagde architectuur",
-    "Repository pattern",
-    "Microservices",
-    "Dependency injection",
-    "Authenticatie",
-    "Markdown"
+    "Power Platform"
    ]
   }
  ]
