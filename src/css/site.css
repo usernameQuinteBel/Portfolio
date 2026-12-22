@@ -78,7 +78,7 @@ img{display:block;max-width:100%}
 @media(max-width:22.4375em){.top nav{gap:var(--space-1-5);font-size:var(--font-size-s)}}
 
 /* ---------- home ---------- */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(var(--size-hero-photo),32%));gap:var(--space-5);align-items:end;padding:var(--space-5) 0 var(--space-6)}
+.hero{min-height:calc(100svh - var(--size-header));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(var(--size-hero-photo),32%));gap:var(--space-5);align-items:center;padding:var(--space-5) 0}
 .hero>div:first-child{container-type:inline-size}
 .hero h1{font-size:var(--font-size-hero);white-space:nowrap}
 .hero .lead{margin-top:var(--space-4);max-width:40ch}
