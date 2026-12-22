@@ -219,63 +219,139 @@
   "Plannen",
   "Stressbestendig"
  ],
- "vakken": [
+ "overmij": [
+  "Vijf jaar lang leerde ik hoe je een huis bouwt. Plannen tekenen, uitrekenen of iets blijft staan, nadenken over wie erin gaat wonen. Ergens onderweg merkte ik dat ik liever bouwde wat op een scherm staat. Dus stapte ik over naar IT.",
+  "Die achtergrond neem ik mee. Ik begin niet met code maar met een plan. Wie gaat het gebruiken, wat moet het doen en waar kan het mislopen? Pas daarna bouw ik, tot het echt staat.",
+  "Vroeger reed ik BMX op hoog niveau en stond ik bijna elk weekend ergens anders in Europa aan de start. Nu sta ik bijna elke dag in de gym. Een vast schema en elke keer een beetje beter. Zo werk ik ook aan mijn projecten."
+ ],
+ "skills": [
   {
    "thema": "Programmeren",
-   "vakken": [
-    "Programming Essentials",
-    "OO Development",
-    "Java Development",
-    "React & .NET Development",
-    "AI.NET",
-    "Software Modeling & Design"
+   "items": [
+    "Python",
+    "Java",
+    "C#",
+    "JavaScript",
+    "SQL",
+    "HTML",
+    "CSS",
+    "Bash",
+    "CircuitPython"
    ]
   },
   {
    "thema": "Web en apps",
-   "vakken": [
-    "Webdesign Essentials",
-    "Web Development",
-    "Full Stack Essentials",
-    "UI/UX",
-    "Mobile & AR Development"
+   "items": [
+    "React",
+    "Axios",
+    "ASP.NET Core",
+    "Entity Framework Core",
+    "Spring Boot",
+    "JPA",
+    ".NET MAUI (MVVM)",
+    "Flutter",
+    "Tailwind CSS",
+    "Alpine.js",
+    "REST API's",
+    "Single-page applications"
    ]
   },
   {
    "thema": "Data en AI",
-   "vakken": [
-    "Data Essentials",
-    "Data Science",
-    "Data Visualisation",
-    "Artificial Intelligence"
+   "items": [
+    "MySQL",
+    "MongoDB",
+    "Datamodellering (ERD)",
+    "Qlik Sense",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Regex en web scraping",
+    "Machine learning",
+    "Deep learning",
+    "Zoekalgoritmes",
+    "Azure AI",
+    "Microsoft Agent Framework",
+    "Chatbots met Adaptive Cards"
    ]
   },
   {
-   "thema": "Infrastructuur en security",
-   "vakken": [
-    "Operating Systems",
-    "Network Essentials",
-    "Cloud & DevOps",
-    "IoT Essentials",
-    "Security Essentials",
-    "Application Security"
+   "thema": "Cloud en infrastructuur",
+   "items": [
+    "Docker",
+    "CI/CD-pipelines",
+    "Infrastructure as Code",
+    "Azure",
+    "MongoDB Atlas",
+    "Linux (Ubuntu)",
+    "Cisco-netwerken en Packet Tracer",
+    "IPv4-adressering"
    ]
   },
   {
-   "thema": "Business en communicatie",
-   "vakken": [
-    "Business & IT Processes",
-    "The Digital Startup",
-    "Enterprise Solutions",
-    "Communication Skills"
+   "thema": "IoT en hardware",
+   "items": [
+    "Orange Pi",
+    "Raspberry Pi Pico",
+    "GPIO",
+    "PWM en SPI",
+    "Sensoren en actuatoren",
+    "Fritzing",
+    "Lasersnijden en 3D-printen"
    ]
   },
   {
-   "thema": "Projecten",
-   "vakken": [
-    "Skills Integration Lab 1",
-    "Skills Integration Lab 2",
-    "Skills Integration Lab 3"
+   "thema": "Security",
+   "items": [
+    "Pentesten (SQL injection, XSS, CSRF, SSRF)",
+    "Kwetsbaarheidsrapporten",
+    "Burp Suite",
+    "Kali Linux",
+    "TryHackMe",
+    "Cryptografie en hashing",
+    "Steganografie",
+    "Social engineering"
+   ]
+  },
+  {
+   "thema": "Ontwerp en analyse",
+   "items": [
+    "Figma en FigJam",
+    "Wireframes en prototypes",
+    "User journeys",
+    "Gebruikerstesten",
+    "UX-heuristieken",
+    "Photoshop",
+    "UML (use case, class, sequence)",
+    "StarUML",
+    "Requirements en MoSCoW",
+    "Unity AR"
+   ]
+  },
+  {
+   "thema": "Business",
+   "items": [
+    "BPMN",
+    "ERP",
+    "SAP S/4HANA",
+    "Microsoft 365 en Power Platform",
+    "Value Proposition Design",
+    "Business Model Canvas"
+   ]
+  },
+  {
+   "thema": "Werkwijze",
+   "items": [
+    "Git en GitHub",
+    "Unit testing",
+    "Design patterns",
+    "SOLID en refactoring",
+    "Gelaagde architectuur",
+    "Repository pattern",
+    "Microservices",
+    "Dependency injection",
+    "Authenticatie",
+    "Markdown"
    ]
   }
  ]

@@ -13,7 +13,7 @@ Werkafspraken voor wie aan dit portfolio werkt: ik, of een AI-tool. Lees eerst `
 | Pad | Wat |
 |---|---|
 | `src/site.html` | De pagina's (HTML) en de paginalogica. Bevat placeholders `{{...}}`. |
-| `src/content/site.json` | Projecten, traject, vakken en soft skills. Hier pas je inhoud aan, niet in de HTML. |
+| `src/content/site.json` | Projecten, traject, tekst over mij, skills en soft skills. Hier pas je inhoud aan, niet in de HTML. |
 | `src/css/tokens.css` | **Het design system.** Alle kleuren, lettertypes, maten, afstanden, hoeken, schaduwen en bewegingen. |
 | `src/css/site.css` | Portfolio: basis, componenten, pagina's, formulier. |
 | `src/css/mac.css` | Laptop, gsm en de verborgen Mac. |

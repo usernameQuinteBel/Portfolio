@@ -135,7 +135,11 @@ img{display:block;max-width:100%}
 .words{display:flex;flex-wrap:wrap;gap:var(--space-0-5) var(--space-4);font-size:var(--font-size-words);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin:0;padding:0;list-style:none}
 .words>*:nth-child(odd){color:var(--color-accent)}
 .words>*:nth-child(even){color:var(--color-text-muted)}
-/* vakken: per onderwerp een kop met een bulletlijst, in kolommen naast elkaar */
+/* tekst over mij */
+.bio{max-width:var(--size-article);display:grid;gap:var(--space-3)}
+.bio p{font-size:var(--font-size-lead);line-height:1.6;color:var(--color-text-muted);max-width:62ch}
+.bio p:first-child{color:var(--color-text)}
+/* skills: per onderwerp een kop met een bulletlijst, in kolommen naast elkaar */
 .themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(var(--size-vak-col),calc((100% - 2 * var(--space-2)) / 3))),1fr));gap:var(--space-2)}
 .theme{background:var(--color-bg-subtle);border-radius:var(--radius-l);padding:var(--space-4)}
 .theme h3{font-size:var(--font-size-l);font-weight:600;color:var(--color-accent);line-height:var(--line-height-body);margin:0 0 var(--space-1-5)}

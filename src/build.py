@@ -1,7 +1,7 @@
 """Bouwt de site. Gebruik: python src/build.py
 
 - leest src/site.html, src/parts/* en src/content/site.json
-- zet de inhoud (projecten, traject, vakken, soft skills) al als HTML in de pagina,
+- zet de inhoud (projecten, traject, tekst over mij, skills, soft skills) al als HTML in de pagina,
   zodat ze zonder JavaScript leesbaar is voor bezoekers, zoekmachines en AI-crawlers
 - kopieert src/css/* naar css/
 - schrijft index.html in de map erboven
@@ -82,9 +82,10 @@ s = (here / 'site.html').read_text(encoding='utf-8')
 s = fill(s, '<div class="info" id="homeInfo" tabindex="-1"', info(ps[0]))
 s = fill(s, '<div class="info" id="projInfo"', info(ps[0]))
 s = fill(s, '<div class="list reveal" id="projList"', proj_list(ps))
-s = fill(s, '<div class="themes reveal" id="vakken"', ''.join(
-    f'<div class="theme"><h3>{e(t["thema"])}</h3><ul>' + ''.join(f'<li>{e(v)}</li>' for v in t['vakken']) + '</ul></div>'
-    for t in data['vakken']))
+s = fill(s, '<div class="themes reveal" id="skills"', ''.join(
+    f'<div class="theme"><h3>{e(t["thema"])}</h3><ul>' + ''.join(f'<li>{e(v)}</li>' for v in t['items']) + '</ul></div>'
+    for t in data['skills']))
+s = fill(s, '<div class="bio reveal" id="bio"', ''.join(f'<p>{e(x)}</p>' for x in data['overmij']))
 # soft skills als woordwolk: vaste afwisseling van groottes (1 = klein, 4 = groot), zodat het geen rij wordt
 CLOUD = [3, 1, 4, 2, 1, 3, 2, 4, 1, 2, 3, 1]
 s = fill(s, '<ul class="cloud reveal" id="soft"', ''.join(

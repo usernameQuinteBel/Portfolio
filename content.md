@@ -45,7 +45,8 @@ Projecten: AUTE (klant, website voor het bedrijf van mijn ouders), QuinteDev Rad
 |---|---|---|---|
 | Intro | Wie ik ben in twee zinnen | Iedereen | Ik doorloop graag het hele traject: concept, interface en logica. |
 | Traject | Mijn ongewone weg tonen | Bedrijven, docenten | Van bouwwetenschappen en elektronica naar apps. |
-| Vakken per jaar | Wat ik leerde | Docenten, bedrijven | Concrete vakken in plaats van algemene skills. |
+| Wie ik ben | Korte tekst over mij (bouw naar IT, BMX, gym) | Docenten, bedrijven | Persoonlijk, geen opsomming. |
+| Skills | Alles wat ik op school leerde, per onderwerp | Docenten, bedrijven | Uit alle vakken van jaar 1 tot 3. |
 | Soft skills | Hoe ik werk | Bedrijven | Korte woorden, geen percentages. |
 
 ### CV
