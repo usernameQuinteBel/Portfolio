@@ -211,7 +211,6 @@
   "Probleemoplossend",
   "Flexibel",
   "Prioriteiten stellen",
-  "Delegeren",
   "Creatief",
   "Nauwkeurig",
   "Presenteren",
@@ -232,48 +231,73 @@
     "Java",
     "C#",
     "JavaScript",
-    "SQL",
-    "HTML en CSS"
+    "SQL"
    ]
   },
   {
-   "thema": "Web en apps",
+   "thema": "Web",
    "items": [
+    "HTML en CSS",
+    "Responsive webdesign",
     "React",
+    "Tailwind CSS",
+    "REST API's"
+   ]
+  },
+  {
+   "thema": "Backend en apps",
+   "items": [
     "ASP.NET Core",
+    "Entity Framework",
     "Spring Boot",
     ".NET MAUI",
-    "Flutter",
-    "Tailwind CSS"
+    "Flutter"
    ]
   },
   {
-   "thema": "Data en AI",
+   "thema": "Data",
    "items": [
-    "MySQL en MongoDB",
+    "MySQL",
+    "MongoDB",
+    "Datamodellering",
     "Qlik Sense",
-    "Pandas en NumPy",
+    "Pandas en NumPy"
+   ]
+  },
+  {
+   "thema": "AI",
+   "items": [
     "Machine learning",
     "Deep learning",
-    "Azure AI"
+    "Zoekalgoritmes",
+    "Azure AI",
+    "Chatbots"
    ]
   },
   {
-   "thema": "Cloud en infrastructuur",
+   "thema": "Cloud en netwerken",
    "items": [
     "Docker",
     "CI/CD",
-    "Git en GitHub",
     "Linux",
-    "Netwerken (Cisco)",
-    "IoT (Raspberry Pi)"
+    "Cisco-netwerken",
+    "Git en GitHub"
+   ]
+  },
+  {
+   "thema": "IoT en hardware",
+   "items": [
+    "Orange Pi",
+    "Raspberry Pi Pico",
+    "Sensoren en actuatoren",
+    "Elektronica",
+    "3D-printen"
    ]
   },
   {
    "thema": "Security",
    "items": [
     "Pentesten",
-    "SQL injection en XSS",
     "Burp Suite",
     "Kali Linux",
     "Cryptografie",
@@ -281,10 +305,9 @@
    ]
   },
   {
-   "thema": "Ontwerp en analyse",
+   "thema": "Ontwerp en business",
    "items": [
     "Figma",
-    "UX-onderzoek",
     "UML",
     "BPMN",
     "SAP S/4HANA",
