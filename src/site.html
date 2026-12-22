@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quinte Belmans · Portfolio</title>
+<meta name="description" content="Portfolio van Quinte Belmans, student Applicatieontwikkeling in Geel. Websites, apps en games die ik ontwierp en bouwde, van idee tot werkende versie.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22q%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%224%22%20y1%3D%2228%22%20x2%3D%2228%22%20y2%3D%224%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233B2FD6%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%235B5BF0%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235FB4F5%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg%20stroke%3D%22url%28%23q%29%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M7.4%2018.4L13.4%2024.4M10%2010L22%2022M18.6%207.6L24.6%2013.6%22/%3E%3C/g%3E%3Cg%20fill%3D%22url%28%23q%29%22%3E%3Ccircle%20cx%3D%2214.6%22%20cy%3D%223.6%22%20r%3D%222.5%22/%3E%3Ccircle%20cx%3D%2217.4%22%20cy%3D%2228.4%22%20r%3D%222.5%22/%3E%3C/g%3E%3C/svg%3E%0A">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/mac.css">
+<link rel="stylesheet" href="css/chess.css">
+<link rel="stylesheet" href="css/world.css">
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="mark" href="/" data-p="home">Quinte Belmans</a>
+    <nav aria-label="Hoofdmenu" id="nav"><a href="/" data-p="home">Home</a><a href="/projecten" data-p="projecten">Projecten</a><a href="/over-mij" data-p="over">Over mij</a><a href="/cv" data-p="cv">CV</a><a href="/contact" data-p="contact">Contact</a><span class="ml" id="ml" aria-hidden="true"></span></nav>
+  </div>
+</header>
+
+
+<main id="main" tabindex="-1">
+<section class="page" id="p-home" data-page="home">
+    <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1 class="big reveal">Quinte<br>Belmans</h1>
+        <p class="lead reveal">Student Applicatieontwikkeling in Geel. Ik ontwerp en bouw websites, apps en games, van het eerste idee tot de werkende versie.</p>
+      </div>
+      <div class="photo reveal has" id="photo" role="img" aria-label="Foto van Quinte Belmans" style="background-image:url('img/quinte.jpg')"><span><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg>Foto</span></div>
+    </div>
+    <div class="sec">
+      <h2 class="reveal">Uitgelicht</h2>
+      <p class="closehint" aria-live="polite">Klik buiten het scherm om te sluiten</p>
+      <div class="stage reveal"><a class="skip skip-local" href="#homeInfo">Sla de computer over</a><div id="homeDev"></div><div class="info" id="homeInfo" tabindex="-1"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="p-projecten" data-page="projecten">
+    <div class="wrap">
+    <div class="head">
+      <h1 class="big reveal">Projecten</h1>
+      <p class="lead reveal">Dit zijn mijn projecten. Klik op een project om het te bekijken.</p>
+    </div>
+    <div class="sec">
+      <div class="stage reveal"><div id="projDev"></div><div class="info" id="projInfo"></div></div>
+      <div class="list reveal" id="projList" aria-label="Alle projecten"></div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="p-over" data-page="over">
+    <div class="wrap">
+    <div class="head">
+      <h1 class="big reveal">Over mij</h1>
+      <p class="lead reveal">Student Applicatieontwikkeling aan Thomas More in Geel. Ik werk het liefst aan projecten waar ik het hele traject doorloop: van concept en interface tot de logica erachter.</p>
+    </div>
+  </div>
+  <div class="hz" id="hz"><div class="pin"><div class="wrap"><h2>Traject</h2></div><div class="wrap" style="overflow:visible"><div class="track" id="track"><span class="rail"><i id="rail"></i></span></div></div></div></div>
+  <div class="wrap">
+    <div class="sec" style="padding-top:var(--space-7)">
+      <div class="sh reveal"><h2>Vakken</h2><p class="lead">Alles wat ik de voorbije drie jaar volgde.</p></div>
+      <div class="themes reveal" id="vakken"></div>
+    </div>
+    <div class="sec">
+      <h2 class="reveal">Soft skills</h2>
+      <ul class="cloud reveal" id="soft" aria-label="Soft skills"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="p-cv" data-page="cv">
+    <div class="wrap">
+    <div class="head">
+      <h1 class="big reveal">CV</h1>
+      <p class="lead reveal">Bekijk mijn cv hieronder, download het als PDF of open het in een nieuw tabblad.</p>
+    </div>
+    <div class="sec">
+      <div class="cvw">
+        <div class="sheet reveal" id="sheet">
+          <div class="a4">
+            <h2>Quinte Belmans</h2>
+            <p class="sub">Student Applicatieontwikkeling · Geel · quintebelmans@gmail.com</p>
+            <h3>Opleiding</h3>
+            <dl><dt>2026 – nu</dt><dd>Applicatieontwikkeling, Thomas More Geel</dd><dt>2025 – 2026</dt><dd>Applicatieontwikkeling &amp; AI, Thomas More Geel</dd><dt>okt 2025</dt><dd>BIP Exchange AI, Tomas Bata University, Zlín</dd><dt>2024 – 2025</dt><dd>Elektronica-ICT, Thomas More Geel</dd><dt>2019 – 2024</dt><dd>Bouwwetenschappen, Sint-Jozef Geel</dd><dt>2017 – 2019</dt><dd>IW-STEM, Sint-Aloysius Geel</dd></dl>
+            <h3>Ervaring</h3>
+            <dl><dt>2022 – 2025</dt><dd>Monitor sportkampen</dd></dl>
+            <h3>Talen</h3><p>Nederlands · Engels · Frans</p>
+          </div>
+        </div>
+        <div class="side reveal">
+          <div class="act">
+            <a class="go" href="/cv" data-p="cv" id="cvDl"><i><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v11M4 8.5l5 5 5-5M3 16h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></i><span>Download PDF</span></a>
+            <a class="btn" href="/cv" data-p="cv" id="cvOpen" target="_blank" rel="noopener">Open in nieuw tabblad</a>
+            <p class="note" id="cvNote" role="status"></p>
+          </div>
+          <div class="facts">
+            <h3>In het kort</h3>
+            <dl>
+              <dt>Opleiding</dt><dd>Applicatieontwikkeling, 3e jaar</dd>
+              <dt>School</dt><dd>Thomas More, Geel</dd>
+              <dt>Ervaring</dt><dd>Monitor sportkampen (2022 – 2025)</dd>
+              <dt>Woonplaats</dt><dd>Geel, België</dd>
+              <dt>Talen</dt><dd>Nederlands, Engels, Frans</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="cta reveal">
+        <div><h2>Samen iets bouwen?</h2><p>Stuur me een bericht via het contactformulier.</p></div>
+        <a class="go" href="/contact" data-p="contact"><i><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></i><span>Neem contact op</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="p-contact" data-page="contact">
+    <div class="wrap">
+    <div class="head">
+      <h1 class="big reveal">Contact</h1>
+      <p class="lead reveal">Een idee, een website of gewoon een vraag over een project: stuur me een bericht.</p>
+    </div>
+    <div class="sec">
+      <div class="cg">
+        <form class="reveal" id="form" action="/api/contact.php" method="post" novalidate>
+          <label for="fn">Naam<input id="fn" name="naam" autocomplete="name" placeholder="Je naam" required maxlength="100" aria-describedby="fn-err"><span class="err" id="fn-err"></span></label>
+          <label for="fe">E-mail<input id="fe" name="email" type="email" autocomplete="email" placeholder="jij@voorbeeld.be" required aria-describedby="fe-err"><span class="err" id="fe-err"></span></label>
+          <label for="fm">Bericht<textarea id="fm" name="bericht" placeholder="Waarover wil je het hebben?" required minlength="10" maxlength="5000" aria-describedby="fm-err"></textarea><span class="err" id="fm-err"></span></label>
+          <label class="sr-only" aria-hidden="true">Laat dit veld leeg<input name="website" tabindex="-1" autocomplete="off"></label>
+          <button class="go" type="submit"><i><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></i><span>Verstuur bericht</span></button>
+          <p class="note" id="fnote" role="status" aria-live="polite"></p>
+          <p class="note ok nojs-msg" id="verstuurd">Bedankt! Je bericht is verstuurd.</p>
+          <p class="note bad nojs-msg" id="fout">Versturen lukte niet. Controleer de velden of mail naar quintebelmans@gmail.com.</p>
+        </form>
+        <div class="quick reveal">
+          <h2 class="h3">Liever rechtstreeks?</h2>
+          <p class="note">Mail, of bekijk mijn code en profiel.</p>
+          {{SOCIAL}}
+        </div>
+      </div>
+      <div class="more-links reveal">
+        <a href="/projecten" data-p="projecten"><span><h3>Projecten</h3><p>Bekijk waar ik aan werkte.</p></span><svg width="20" height="20" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M6 4h8v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <a href="/cv" data-p="cv"><span><h3>CV</h3><p>Opleiding en ervaring in één blad.</p></span><svg width="20" height="20" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M6 4h8v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <a href="https://github.com/usernameQuinteBel" target="_blank" rel="noopener"><span><h3>GitHub</h3><p>Mijn code en repositories.</p></span><svg width="20" height="20" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M6 4h8v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap row">
+    <div><h3>Mail me gerust.</h3><a class="m ul" href="mailto:quintebelmans@gmail.com">quintebelmans@gmail.com</a></div>
+    {{SOCIAL}}
+  </div>
+  <span class="wm" aria-hidden="true">Quinte Belmans</span>
+  <span class="sr-only">© 2026 Quinte Belmans</span>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+{{FIREBASE}}
+{{WORLDJS}}
+{{CHESSJS}}
+</script>
+<script>
+{
+/* eigen domein: lokaal valt het terug op de live site */
+const SELF=location.protocol.startsWith('http')&&!/^(localhost|127\.)/.test(location.hostname)?location.origin:'https://quinte-portfolio.netlify.app';
+/* inhoud komt uit src/content/site.json (build.py zet ze hier en al als HTML in de pagina) */
+const DATA={{DATA}};
+const P=DATA.projecten.map(p=>({...p,c:`var(--color-project-${p.id})`,...(p.eigen?{url:SELF+p.url,host:SELF.replace(/^https?:\/\//,'')+p.url.replace(/\/$/,'')}:{})}));
+const TRK=DATA.traject.map(t=>[t.jaar,t.titel,t.tekst]);
+const SOFT=DATA.softskills;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let st={sel:0,d:'',m:'',cv:'',p:''};
+const SHOTS={aute:'img/projecten/aute.jpg',radio:'img/projecten/radio.jpg',fridge:'img/projecten/fridge.jpg',bridge:'img/projecten/bridge.jpg'};
+const img=(p,k)=>k==='d'?(SHOTS[p.id]||''):'';
+const ARROW=`<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M6 4h8v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
+const goLink=(href,label)=>`<a class="go" href="${esc(href)}"${href.startsWith('http')?' target="_blank" rel="noopener"':''}><i>${ARROW}</i><span>${esc(label)}</span></a>`;
+const detail=p=>`/project/${p.slug}/`;
+const infoHTML=p=>`<h2>${esc(p.name)}</h2><p>${esc(p.text)}</p>${goLink(detail(p),'Bekijk project')}`;
+
+{{DEVICESJS}}
+
+function renderHome(){mount(document.getElementById('homeDev'),P[0]);document.getElementById('homeInfo').innerHTML=infoHTML(P[0])}
+function renderProj(anim){
+  const p=P[st.sel],dv=document.getElementById('projDev');
+  if(!dv._pv)dv._pv=plainMount(dv);dv._pv.show(p.id);
+  document.getElementById('projInfo').innerHTML=infoHTML(p);
+  document.getElementById('projList').innerHTML=P.map((q,i)=>{const t=img(q,'d');return `<div class="item"><button type="button" data-i="${i}" aria-pressed="${i===st.sel}"><span class="nm"><h3>${esc(q.name)}</h3><span>${esc(q.meta)}</span></span><span class="ar">${ARROW}</span></button><div class="more"><div><div class="in"><div class="th" style="--c:${q.c};${t?`background-image:url(${t})`:''}">${t?'':`<b>${esc(q.name)}</b>`}</div><div><p>${esc(q.text)}</p><a class="ul more-go" href="${detail(q)}">Lees het hele verhaal</a></div></div></div></div></div>`}).join('');
+  /* mini-voorbeeld van de site: laadt pas als je over het project gaat */
+  document.querySelectorAll('#projList .item').forEach(it=>{const fr=it.querySelector('.th iframe');if(!fr)return;const th=fr.parentElement;
+    const fit=()=>{const w=th.clientWidth;if(!w)return;const s=w/1280;fr.style.width='1280px';fr.style.height=(th.clientHeight/s)+'px';fr.style.transform=`scale(${s})`};
+    const go=()=>{if(!fr.src){fr.addEventListener('load',()=>th.classList.add('ok'),{once:true});fr.src=fr.dataset.src}fit()};
+    it.addEventListener('pointerenter',go);it.addEventListener('focusin',go);new ResizeObserver(fit).observe(th)});
+}
+document.getElementById('projList').addEventListener('click',e=>{const b=e.target.closest('.item>button');if(!b)return;endGame();st.sel=+b.dataset.i;renderProj(true);const y=document.getElementById('projDev').getBoundingClientRect().top+scrollY-110;if(lenis)lenis.scrollTo(y);else window.scrollTo({top:y,behavior:'smooth'})});
+
+/* traject */
+if(!document.querySelector('#track article'))document.getElementById('track').insertAdjacentHTML('beforeend',TRK.map((t,i)=>`<article class="${i===TRK.length-1?'now':''}"><time>${esc(t[0])}</time><div><h3>${esc(t[1])}</h3><p>${esc(t[2])}</p></div></article>`).join(''));
+const hz=document.getElementById('hz'),track=document.getElementById('track'),rail=document.getElementById('rail'),arts=[...track.querySelectorAll('article')];
+/* lengte = tot de laatste kaart (nu) helemaal in beeld staat, met dezelfde marge als links */
+const sizeHz=()=>{const l=arts[arts.length-1],pad=parseFloat(getComputedStyle(track).paddingRight)||0,len=Math.max(0,track.offsetLeft+l.offsetLeft+l.offsetWidth+pad-track.parentElement.clientWidth);hz.style.setProperty('--len',len+'px');track.querySelector('.rail').style.width=(l.offsetLeft+38)+'px';return len};
+let hzLen=0;
+const onScroll=()=>{
+  document.getElementById('top').classList.toggle('sc',scrollY>8);
+  if(!hz.offsetParent)return;
+  const r=hz.getBoundingClientRect(),total=hz.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,(72-r.top)/Math.max(1,total)));
+  const x=p*hzLen;track.style.transform=`translateX(${-x}px)`;
+  const last=arts[arts.length-1].offsetLeft+38,mid=x+track.parentElement.clientWidth*.6;
+  rail.style.setProperty('--done',Math.min(last,mid+p*Math.max(0,last-mid))+'px'); /* op het einde loopt de lijn door tot 'nu' */
+  arts.forEach((a,i)=>a.classList.toggle('past',i<arts.length-1&&a.offsetLeft+38<=mid));
+};
+window.addEventListener('scroll',onScroll,{passive:true});
+window.addEventListener('resize',()=>{hzLen=sizeHz();onScroll();placeLine()});
+
+
+
+/* CV */
+const note=document.getElementById('cvNote');
+/* cv.pdf: build.py zet de links goed als het bestand bestaat; anders een duidelijke melding */
+st.cv={{CVPDF}};
+if(st.cv){const d=document.getElementById('cvDl'),o=document.getElementById('cvOpen');d.href=o.href='cv.pdf';d.setAttribute('download','CV Quinte Belmans.pdf');d.removeAttribute('data-p');o.removeAttribute('data-p')}
+const noPdf=e=>{if(st.cv)return;e.preventDefault();e.stopPropagation();note.textContent='De pdf-versie volgt binnenkort. Wil je hem nu al? Mail naar quintebelmans@gmail.com.'};
+document.getElementById('cvDl').addEventListener('click',noPdf,true);document.getElementById('cvOpen').addEventListener('click',noPdf,true);
+
+
+
+/* contactformulier (test: niets wordt verstuurd) */
+/* contactformulier: controle per veld, bezig, verstuurd of fout */
+{const f=document.getElementById('form'),note=document.getElementById('fnote'),btn=f.querySelector('button[type=submit]'),lbl=btn.querySelector('span');
+ const F={naam:f.elements.naam,email:f.elements.email,bericht:f.elements.bericht};
+ const msg=el=>{const v=el.value.trim();if(el===F.naam)return v?'':'Vul je naam in.';if(el===F.email)return !v?'Vul je e-mailadres in.':el.validity.typeMismatch?'Dit e-mailadres klopt niet. Voorbeeld: jij@voorbeeld.be':'';if(el===F.bericht)return v.length<10?'Schrijf een bericht van minstens 10 tekens.':'';return ''};
+ const show=(el,t)=>{el.setAttribute('aria-invalid',t?'true':'false');document.getElementById(el.getAttribute('aria-describedby')).textContent=t};
+ Object.values(F).forEach(el=>{el.addEventListener('blur',()=>{if(el.value)show(el,msg(el))});el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')show(el,msg(el))})});
+ const state=(s,t)=>{note.className='note'+(s==='ok'?' ok':s==='bad'?' bad':'');note.textContent=t||''};
+ f.addEventListener('submit',async e=>{e.preventDefault();
+  let first=null;Object.values(F).forEach(el=>{const t=msg(el);show(el,t);if(t&&!first)first=el});
+  if(first){state('bad','Controleer de velden in het rood.');first.focus();return}
+  if(!location.protocol.startsWith('http')){state('bad','Versturen werkt alleen op de echte website.');return}
+  btn.disabled=true;btn.setAttribute('aria-busy','true');lbl.textContent='Bezig met versturen…';state('','');
+  Object.values(F).forEach(el=>el.readOnly=true);
+  try{const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});
+   let j={};try{j=await r.json()}catch(x){}
+   if(r.ok&&j.ok){f.reset();Object.values(F).forEach(el=>el.removeAttribute('aria-invalid'));state('ok',j.message||'Bedankt! Je bericht is verstuurd.')}
+   else{if(j.errors)Object.entries(j.errors).forEach(([k,t])=>F[k]&&show(F[k],t));state('bad',j.message||'Versturen lukte niet. Probeer het opnieuw of mail naar quintebelmans@gmail.com.')}}
+  catch(x){state('bad','Geen verbinding. Controleer je internet en probeer het opnieuw. Je tekst blijft staan.')}
+  finally{btn.disabled=false;btn.removeAttribute('aria-busy');lbl.textContent='Verstuur bericht';Object.values(F).forEach(el=>el.readOnly=false)}});
+}
+
+
+
+
+
+/* magic line in de navbar */
+const nav=document.getElementById('nav'),ml=document.getElementById('ml');
+const lineTo=a=>{if(!a){ml.style.width='0';return}ml.style.width=a.offsetWidth+'px';ml.style.transform=`translate(${a.offsetLeft}px,${a.offsetTop+a.offsetHeight-nav.offsetHeight}px)`};
+const placeLine=()=>lineTo(nav.querySelector('[aria-current=page]'));
+nav.addEventListener('mouseover',e=>{const a=e.target.closest('a');if(a)lineTo(a)});
+nav.addEventListener('focusin',e=>{const a=e.target.closest('a');if(a)lineTo(a)});
+nav.addEventListener('mouseleave',placeLine);nav.addEventListener('focusout',placeLine);
+
+let io,lenis=null;
+function observe(){if(io)io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.page.on .reveal').forEach(n=>{n.classList.remove('in');io.observe(n)})}
+const PAGES=['home','projecten','over','cv','contact'];
+/* nette URL's (/projecten i.p.v. #projecten) op de echte site; elders (lokaal bestand, preview) blijft het #hash */
+const PATHS={home:'/',projecten:'/projecten',over:'/over-mij',cv:'/cv',contact:'/contact'};
+const PRETTY=/(^|\.)netlify\.app$|(^|\.)quintedev\.be$|^localhost$|^127\./.test(location.hostname);
+let curPage='home';
+function pageNow(){const h=location.hash.slice(1);if(PAGES.includes(h))return h;if(PRETTY){const p=location.pathname.replace(/\/+$/,'')||'/';const k=Object.keys(PATHS).find(x=>PATHS[x]===p);if(k)return k}return 'home'}
+function go(page,replace){if(!PAGES.includes(page))page='home';
+  if(PRETTY){const u=PATHS[page];if(location.pathname!==u||location.hash)history[replace?'replaceState':'pushState'](null,'',u)}else{const u='#'+page;if(location.hash!==u){if(replace)history.replaceState(null,'',u);else history.pushState(null,'',u)}}
+  route()}
+window.QB_GO=go;
+document.addEventListener('click',e=>{if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const a=e.target.closest('a[data-p]');if(!a||a.target==='_blank')return;e.preventDefault();go(a.dataset.p)});
+function route(){
+  let h=pageNow();curPage=h;
+  endGame();exitFs();
+  document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.dataset.page===h));
+  nav.querySelectorAll('a').forEach(a=>{if(a.dataset.p===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  placeLine();
+  if(lenis)lenis.scrollTo(0,{immediate:true});else window.scrollTo(0,0);
+  if(h==='over'){hzLen=sizeHz()}
+  observe();onScroll();fitTitle();
+}
+window.addEventListener('popstate',route);
+window.addEventListener('hashchange',()=>{if(PAGES.includes(location.hash.slice(1)))route()});
+/* skiplinks: focus verplaatsen zonder de URL te veranderen */
+document.addEventListener('click',e=>{const a=e.target.closest('a.skip');if(!a)return;const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus({preventScroll:false});t.scrollIntoView({block:'start'})});
+/* oude links met #pagina omzetten naar de nette URL */
+if(PRETTY&&PAGES.includes(location.hash.slice(1)))history.replaceState(null,'',PATHS[location.hash.slice(1)]);
+renderHome();renderProj();route();
+function fitTitle(){const h=document.querySelector('.hero h1');if(!h||!h.offsetParent)return;h.style.fontSize='';const box=h.parentElement.clientWidth;let fs=parseFloat(getComputedStyle(h).fontSize);let g=0;while(h.scrollWidth>box&&fs>36&&g++<40){fs-=2;h.style.fontSize=fs+'px'}}
+window.addEventListener('resize',fitTitle);
+document.fonts&&document.fonts.ready.then(()=>{fitTitle();placeLine();if(curPage==='over'){hzLen=sizeHz();onScroll()}});
+try{if(window.Lenis&&!matchMedia('(prefers-reduced-motion: reduce)').matches){lenis=new Lenis();const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}}catch(e){}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# geheimen
+api/config.php
+ai-config.js
+# gebouwde bestanden worden wel gecommit (Combell heeft geen buildstap)
+# lokaal
+.DS_Store
+Thumbs.db
+__pycache__/

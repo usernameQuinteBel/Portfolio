@@ -1,0 +1,19 @@
+# Combell (Apache): nette URL's, eigen 404 en afgeschermde bestanden
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+RewriteBase /
+
+# pagina's van de site zelf: /projecten, /over-mij, /cv, /contact tonen index.html
+RewriteRule ^(projecten|over-mij|cv|contact)/?$ index.html [L]
+
+# oude adressen
+RewriteRule ^london-bridge/?$ /project/london-bridge/ [R=301,L]
+
+# bronbestanden en notities nooit publiek tonen
+RewriteRule ^(src|\.git)(/|$) - [R=404,L]
+<FilesMatch "(^config(\.example)?\.php$|\.md$|\.py$|^\.)">
+  Require all denied
+</FilesMatch>
