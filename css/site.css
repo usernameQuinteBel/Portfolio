@@ -167,6 +167,7 @@ img{display:block;max-width:100%}
 /* ---------- cv ---------- */
 .cvw{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-6);align-items:start}
 .sheet{position:relative;overflow:hidden;aspect-ratio:210/297;background:var(--color-surface);border:var(--border-width) solid var(--color-border);border-radius:var(--radius-m);box-shadow:var(--shadow-sheet)}
+.cvimg{display:block;height:100%}.cvimg img{display:block;width:100%;height:100%;object-fit:contain}
 .sheet iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .a4{padding:8%;font-size:var(--font-size-cv);line-height:1.5}
 .a4 h2{font-size:2.4em;margin-bottom:.2em}
