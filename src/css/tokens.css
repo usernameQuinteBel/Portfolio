@@ -136,6 +136,7 @@
   --move-shift:12px;
   --move-lift:6px;
   --move-nudge:3px;
+  --scroll-hz-ratio: 1.8; /* hoeveel px verticaal scrollen per px dat het traject opzij schuift */
   --move-float-x:4px;
   --move-float-y:6px;
   --focus-width:2px;

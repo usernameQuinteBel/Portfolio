@@ -11,8 +11,8 @@
    "slug": "aute",
    "pagina": {
     "intro": "Schrijnwerkerij AUTE in Laakdal is het bedrijf van mijn ouders. Hun oude website was verouderd en ze wilden een site die hun werk beter toont. Ik ontwierp en bouwde de nieuwe website zelf.",
-    "rol": "Ik deed alles zelf: ontwerp, code en online zetten. TODO: welke tools gebruikte je (bv. Figma, HTML/CSS/JS) en wat was de grootste uitdaging?",
-    "leerde": "TODO: wat leerde je bij dit project, zowel technisch als door met je ouders als klant te werken?",
+    "rol": "Ik deed alles zelf. Eerst ontwierp ik de site in Figma, daarna bouwde ik hem met HTML, CSS en JavaScript. Het grootste stuk is de 3D-ontwerptool. Daarmee stelt een klant zelf een keuken, badkamer of dressing samen met echte materialen en stuurt hij het ontwerp als PDF door. Die tool maakte ik met Three.js en jsPDF.",
+    "leerde": "Bouwen voor je eigen ouders is lastiger dan het klinkt. Ze weten heel goed wat ze willen tonen, maar niet altijd hoe dat op een site moet. Ik leerde luisteren, voorstellen tonen en bijsturen tot het klopte. Technisch leerde ik werken met 3D in de browser en een site goed beveiligen zonder server.",
     "fotos": [
      {
       "todo": "Hoofdbeeld: de homepagina op desktop"
@@ -43,8 +43,8 @@
    "slug": "quintedev-radio",
    "pagina": {
     "intro": "QuinteDev Radio is mijn eigen AI-muziekradio: een livestream met een AI-DJ, likes van luisteraars en een liedjesmaker waarmee bezoekers zelf nummers laten genereren.",
-    "rol": "Eigen project: ik bedacht, ontwierp en bouwde alles zelf. TODO: vertel kort hoe de liedjes gemaakt worden en wat het moeilijkste was.",
-    "leerde": "TODO: wat leerde je bij dit project, bv. over livestreams, AI-taken in een wachtrij en de interface?",
+    "rol": "Eigen project, en een van de dingen waar ik het meest trots op ben. Ik ontwierp de site in Figma en bouwde hem met Next.js, React, TypeScript en Tailwind. Supabase bewaart de nummers, likes en playlists en plant met pg_cron wat er speelt. Een gratis Oracle Cloud-server draait dag en nacht de DJ's, de chat en de verzoekjes. Staat er een nummer in de wachtrij en is er geen studio online, dan maakt die server zelf een Kaggle-notebook met een gratis GPU wakker. Dat maakt de muziek met ACE-Step en zet zichzelf na vijf minuten zonder werk weer uit. Gemini schrijft de songteksten en wat de DJ zegt.",
+    "leerde": "De grootste puzzel was alles gratis laten draaien zonder dat mijn eigen pc of een betaalde server aan moet staan. Ik leerde losse gratis diensten aan elkaar koppelen tot één systeem: een database die plant, een kleine server die waakt en een GPU die alleen opstart als er werk is. Daarnaast leerde ik werken met rechten per gebruiker in de database en geheime sleutels buiten de code houden.",
     "fotos": [
      {
       "todo": "Hoofdbeeld: de speler met de AI-DJ"
@@ -76,8 +76,8 @@
    "slug": "gym",
    "pagina": {
     "intro": "Gym is een app voor je pc. Je logt je workouts gewoon in Hevy op je gsm, en de app toont op een 3D-lichaam welke spieren je trainde en hoe je groeit. Op gym.quintedev.be download je de app en stel je de snelkoppeling in.",
-    "rol": "Eigen project: ik bedacht, ontwierp en bouwde alles zelf. De pc-app is gemaakt met React, het 3D-lichaam met Three.js, de gegevens staan in Supabase en met Tauri wordt het een Windows-app. TODO: vertel kort wat het moeilijkste was.",
-    "leerde": "TODO: wat leerde je bij dit project, bv. dat je beter een bestaande app gebruikt voor het loggen en je eigen app richt op wat ontbreekt?",
+    "rol": "Eigen project. Ik ontwierp de app in Figma en bouwde hem met React en Vite. Het 3D-lichaam maakte ik met Three.js, de gegevens staan in Supabase en Tauri maakt er een Windows-app van. Mijn workouts komen uit Hevy, via een snelkoppeling op mijn iPhone.",
+    "leerde": "Eerst wilde ik alles zelf bouwen, ook het loggen in de gym. Daarna zag ik dat Hevy dat al goed doet. Ik leerde kiezen waar mijn app echt iets toevoegt: tonen wat je training met je lichaam doet. Technisch leerde ik twee apps op één database laten draaien en een webapp omzetten naar een desktop-app.",
     "fotos": [
      {
       "todo": "Hoofdbeeld: het 3D-lichaam in de pc-app"
@@ -109,8 +109,8 @@
    "slug": "fridgemate",
    "pagina": {
     "intro": "FridgeMate is een proof of concept voor een digitale start-up: een app die bijhoudt wat er in je koelkast ligt en wanneer het vervalt. We werkten eraan als groep.",
-    "rol": "In het team bouwde ik onder meer de website die het idee toont. TODO: wat deed je nog meer (app, API, concept)?",
-    "leerde": "TODO: wat leerde je bij dit project, technisch en over werken in een team?",
+    "rol": "We werkten als groep aan het idee van de start-up. Ik bouwde onder meer de website die het concept voorstelt, met HTML, CSS en JavaScript.",
+    "leerde": "Ik leerde een idee uitwerken tot iets dat mensen meteen snappen, met een value proposition en een business model canvas. In de groep leerde ik taken verdelen en afspraken nakomen, en ook eerlijk zeggen wanneer iets niet lukte.",
     "fotos": [
      {
       "todo": "Hoofdbeeld: de website"

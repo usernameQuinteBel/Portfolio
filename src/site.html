@@ -300,7 +300,7 @@ renderHome();renderProj();route();
 function fitTitle(){const h=document.querySelector('.hero h1');if(!h||!h.offsetParent)return;h.style.fontSize='';const box=h.parentElement.clientWidth;let fs=parseFloat(getComputedStyle(h).fontSize);let g=0;while(h.scrollWidth>box&&fs>36&&g++<40){fs-=2;h.style.fontSize=fs+'px'}}
 window.addEventListener('resize',fitTitle);
 document.fonts&&document.fonts.ready.then(()=>{fitTitle();placeLine();if(curPage==='over'){hzLen=sizeHz();onScroll()}});
-try{if(window.Lenis&&!matchMedia('(prefers-reduced-motion: reduce)').matches){lenis=new Lenis();const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}}catch(e){}
+try{if(window.Lenis&&!matchMedia('(prefers-reduced-motion: reduce)').matches){lenis=new Lenis({lerp:.075,wheelMultiplier:.85,touchMultiplier:1.2,smoothWheel:true});const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}}catch(e){}
 }
 </script>
 </body>

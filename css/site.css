@@ -112,7 +112,7 @@ img{display:block;max-width:100%}
 @media(max-width:43.75em){.more .in{grid-template-columns:var(--size-thumb-s) minmax(0,1fr)}}
 
 /* ---------- traject: verticaal scrollen schuift de tijdlijn horizontaal ---------- */
-.hz{position:relative;height:calc(100svh + var(--len,var(--size-hz-len)))}
+.hz{position:relative;height:calc(100svh + var(--len,var(--size-hz-len)) * var(--scroll-hz-ratio))}
 .hz .pin{position:sticky;top:var(--size-header);height:calc(100svh - var(--size-header));display:flex;flex-direction:column;justify-content:center;overflow:hidden}
 .hz h2{margin-bottom:var(--space-3)}
 .hz .track{position:relative;display:flex;gap:var(--space-3);will-change:transform;padding:var(--size-track-room) var(--space-gutter) var(--space-1) 0}
