@@ -267,7 +267,7 @@ html.osfs .top{z-index:1}
  #homeDev,#projDev{max-width:none!important}
  .mprev{display:block;position:relative;text-decoration:none;color:inherit;border-radius:var(--mac-size-20);overflow:hidden;background:var(--c);box-shadow:0 var(--mac-size-24) var(--mac-size-50) calc(var(--mac-size-22) * -1) var(--mac-color-indigo-17-a45),0 0 0 var(--mac-size-1) var(--mac-color-indigo-12-a06);-webkit-tap-highlight-color:transparent;transition:transform .2s}
  .mprev:active{transform:scale(.985)}
- .mpf{position:relative;display:grid;place-items:center;aspect-ratio:16/10;overflow:hidden;background:var(--c)}
+ .mpf{position:relative;display:grid;place-items:center;aspect-ratio:4/5;overflow:hidden;background:var(--c)}
  .mpf b{font:800 var(--mac-size-30)/1 Syne,Inter,sans-serif;color:var(--mac-color-white);letter-spacing:-.03em}
  .mpf iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none;background:var(--mac-color-white);opacity:0;transition:opacity .5s}
  .mprev.ok .mpf iframe{opacity:1}

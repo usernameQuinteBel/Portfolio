@@ -2719,7 +2719,8 @@ const MPREV=p=>{const http=p.url.startsWith('http');return `<a class="mprev" sty
  <span class="mpf"${img(p,'d')?` style="background:url(${img(p,'d')}) top center/cover"`:''}>${p.embed?`<iframe title="Voorbeeld van ${esc(p.name)}" data-src="${esc(p.url)}" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>`:`<b>${esc(p.name)}</b>`}</span>
 </a>`};
 const bindMprev=root=>{const a=root.querySelector('.mprev'),fr=a&&a.querySelector('iframe');if(!fr)return;const box=fr.parentElement;
- const fit=()=>{const w=box.clientWidth;if(!w)return;const s=w/1280;Object.assign(fr.style,{width:'1280px',height:(box.clientHeight/s)+'px',transform:`scale(${s})`})};
+ const MW=430; /* de projectsite opent op gsm-breedte, zodat de tekst leesbaar blijft */
+ const fit=()=>{const w=box.clientWidth;if(!w)return;const s=w/MW;Object.assign(fr.style,{width:MW+'px',height:(box.clientHeight/s)+'px',transform:`scale(${s})`})};
  new ResizeObserver(fit).observe(box);
  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting&&box.clientWidth)){fr.addEventListener('load',()=>a.classList.add('ok'),{once:true});fr.src=fr.dataset.src;io.disconnect()}},{rootMargin:'300px'});io.observe(a)};
 
