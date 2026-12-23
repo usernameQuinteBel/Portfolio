@@ -12,6 +12,6 @@ python src/build.py
 ```
 
 Zet daarna alles behalve `src/` online (Combell).
-Voor de chat en het contactformulier maak je `api/config.php` aan op basis van `api/config.example.php`.
+Voor de AI-chat in de Mac maak je `api/config.php` aan op basis van `api/config.example.php`.
 
 Meer uitleg over de opbouw staat in `AGENTS.md`.

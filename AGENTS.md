@@ -6,7 +6,7 @@ Werkafspraken voor wie aan dit portfolio werkt: ik, of een AI-tool. Lees eerst `
 
 - Statische site met vijf pagina's (Home, Projecten, Over mij, CV, Contact). De inhoud staat al in de HTML; JavaScript voegt alleen interactie toe.
 - Onder Home zit een easter egg: een werkende Mac (vensters, apps, schaken, Blokwereld, AI-chat).
-- Hosting: Combell (Apache + PHP). Er is geen buildstap op de server: je uploadt de gebouwde bestanden.
+- Hosting: Combell (Apache + PHP), zonder buildstap: je uploadt de gebouwde bestanden.
 
 ## Waar alles staat
 
@@ -81,11 +81,10 @@ Elke nieuwe component krijgt in `site.css` alle statussen: hover, focus-visible,
 
 ## Techniek die je moet kennen
 
-- Routing: History API (`go()`, `PATHS`). Interne links hebben `data-p`. Lokaal valt het terug op `#pagina`.
-- Demo op Home: `startDemo`/`stopDemo` in `bindMac` sluiten het project (`.win.closing`), tonen het bureaublad en openen het volgende. Stopt bij elke aanraking van het scherm, bij 'minder beweging' en als de laptop niet in beeld is.
-- De Mac: vensterbeheer `W` in `devices.js`; apps registreren zich in `MAC.WIN`, `MAC.BIND` en `MAC.SIZES` in `macos.js`. Het scherm `.scr` heeft `data-lenis-prevent`.
-- Projectsites draaien in iframes. Een nieuw domein moet toegelaten worden in die sites zelf (AUTE: `site.js`, radio: embed-script).
-- Firebase Realtime Database (europe-west1): `chess/players`, `chess/games`, `chess/queue/{lobby,inv,ans}`, `bw/{players,edits,time}`. Nieuwe paden werken pas als de regels ze toelaten.
+- Routing: History API (`go()`, `PATHS` in `site.html`). Interne links hebben `data-p`.
+- De Mac: vensters in `devices.js` (`W`), apps registreren zich in `MAC.WIN`, `MAC.BIND` en `MAC.SIZES` in `macos.js`.
+- Projectsites draaien in iframes. Een nieuw domein moet in die sites zelf toegelaten worden.
+- Multiplayer (schaken, Blokwereld) draait op Firebase. Nieuwe paden werken pas als de databaseregels ze toelaten.
 
 ## Niet doen
 
