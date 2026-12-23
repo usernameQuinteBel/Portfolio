@@ -5,6 +5,7 @@ declare(strict_types=1);
 
 const TO          = 'quintebelmans@gmail.com';
 const MAX_PER_DAY = 10; // berichten per bezoeker per dag
+const MAX_ALL_DAY = 50; // berichten van alle bezoekers samen per dag (tegen spam)
 const FROM        = 'no-reply@quintedev.be'; // afzender op je eigen domein, anders komt de mail in spam
 
 $wantsJson = str_contains($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json');
@@ -41,7 +42,9 @@ $ip   = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . 'qbmail');
 $file = sys_get_temp_dir() . '/qbmail_' . $ip;
 $now  = time();
 $hits = is_file($file) ? array_filter(array_map('intval', explode(',', (string)file_get_contents($file))), fn($t) => $now - $t < 86400) : [];
-if (count($hits) >= MAX_PER_DAY) answer(429, ['ok' => false, 'message' => 'Je stuurde vandaag al veel berichten. Mail rechtstreeks naar ' . TO . '.'], '/contact#fout');
+$dayFile = sys_get_temp_dir() . '/qbmail_dag_' . date('Ymd');
+$day     = (int)@file_get_contents($dayFile);
+if (count($hits) >= MAX_PER_DAY || $day >= MAX_ALL_DAY) answer(429, ['ok' => false, 'message' => 'Je stuurde vandaag al veel berichten. Mail rechtstreeks naar ' . TO . '.'], '/contact#fout');
 
 $schoon  = fn(string $s) => str_replace(["\r", "\n"], ' ', $s);
 $onder   = 'Portfolio: bericht van ' . $schoon($naam);
@@ -57,4 +60,5 @@ if (!mail(TO, '=?UTF-8?B?' . base64_encode($onder) . '?=', $tekst, $headers, '-f
 }
 $hits[] = $now;
 file_put_contents($file, implode(',', $hits), LOCK_EX);
+file_put_contents($dayFile, (string)($day + 1), LOCK_EX);
 answer(200, ['ok' => true, 'message' => 'Bedankt! Je bericht is verstuurd. Ik antwoord zo snel mogelijk.'], '/contact#verstuurd');

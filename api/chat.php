@@ -5,6 +5,7 @@ declare(strict_types=1);
 
 const MAX_PER_HOUR = 30;      // berichten per bezoeker per uur
 const MAX_BODY     = 60000;   // bytes die de browser mag sturen
+const MAX_PER_DAY  = 400;     // berichten voor alle bezoekers samen per dag, zodat niemand de sleutel leeg kan gebruiken
 
 function fail(int $code, string $msg): void {
   http_response_code($code);
@@ -18,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') fail(405, 'Alleen POST.');
 /* alleen aanvragen vanaf de eigen site */
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
 $host   = $_SERVER['HTTP_HOST'] ?? '';
-if ($origin !== '' && parse_url($origin, PHP_URL_HOST) !== $host) fail(403, 'Niet toegestaan.');
+if ($origin === '' || parse_url($origin, PHP_URL_HOST) !== $host) fail(403, 'Niet toegestaan.');
 
 /* sleutel: eerst buiten de webroot, anders naast dit bestand */
 $cfg = null;
@@ -35,6 +36,12 @@ $hits = is_file($file) ? array_filter(array_map('intval', explode(',', (string)f
 if (count($hits) >= MAX_PER_HOUR) fail(429, 'Je hebt het maximum van ' . MAX_PER_HOUR . ' berichten per uur bereikt. Probeer het straks opnieuw.');
 $hits[] = $now;
 file_put_contents($file, implode(',', $hits), LOCK_EX);
+
+/* limiet voor alle bezoekers samen */
+$dayFile = sys_get_temp_dir() . '/qbchat_dag_' . date('Ymd');
+$day     = (int)@file_get_contents($dayFile);
+if ($day >= MAX_PER_DAY) fail(429, 'De chat heeft vandaag zijn limiet bereikt. Probeer het morgen opnieuw.');
+file_put_contents($dayFile, (string)($day + 1), LOCK_EX);
 
 $raw = file_get_contents('php://input', false, null, 0, MAX_BODY + 1);
 if ($raw === false || strlen($raw) > MAX_BODY) fail(413, 'Het gesprek is te lang. Begin een nieuw gesprek.');
