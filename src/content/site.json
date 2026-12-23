@@ -15,13 +15,16 @@
     "leerde": "Bouwen voor je eigen ouders is lastiger dan het klinkt. Ze weten heel goed wat ze willen tonen, maar niet altijd hoe dat op een site moet. Ik leerde luisteren, voorstellen tonen en bijsturen tot het klopte. Technisch leerde ik werken met 3D in de browser en een site goed beveiligen zonder server.",
     "fotos": [
      {
-      "todo": "Hoofdbeeld: de homepagina op desktop"
+      "src": "img/projecten/pagina/aute-1.jpg",
+      "alt": "De homepagina van AUTE met de realisaties in grote beelden"
      },
      {
-      "todo": "De site op gsm"
+      "src": "img/projecten/pagina/aute-2.jpg",
+      "alt": "De 3D-ontwerptool: een keuken met eiland samengesteld"
      },
      {
-      "todo": "Voor en na: oude en nieuwe site"
+      "src": "img/projecten/pagina/aute-3.jpg",
+      "alt": "De site op gsm"
      }
     ],
     "links": [
@@ -47,13 +50,16 @@
     "leerde": "De grootste puzzel was alles gratis laten draaien zonder dat mijn eigen pc of een betaalde server aan moet staan. Ik leerde losse gratis diensten aan elkaar koppelen tot één systeem: een database die plant, een kleine server die waakt en een GPU die alleen opstart als er werk is. Daarnaast leerde ik werken met rechten per gebruiker in de database en geheime sleutels buiten de code houden.",
     "fotos": [
      {
-      "todo": "Hoofdbeeld: de speler met de AI-DJ"
+      "src": "img/projecten/pagina/radio-1.jpg",
+      "alt": "De radio met de speler, wat er net speelde en de top 5"
      },
      {
-      "todo": "De liedjesmaker"
+      "src": "img/projecten/pagina/radio-2.jpg",
+      "alt": "De galerij met liedjes die bezoekers maakten"
      },
      {
-      "todo": "De radio op gsm"
+      "src": "img/projecten/pagina/radio-3.jpg",
+      "alt": "De radio op gsm"
      }
     ],
     "links": [
@@ -80,13 +86,16 @@
     "leerde": "Eerst wilde ik alles zelf bouwen, ook het loggen in de gym. Daarna zag ik dat Hevy dat al goed doet. Ik leerde kiezen waar mijn app echt iets toevoegt: tonen wat je training met je lichaam doet. Technisch leerde ik twee apps op één database laten draaien en een webapp omzetten naar een desktop-app.",
     "fotos": [
      {
-      "todo": "Hoofdbeeld: het 3D-lichaam in de pc-app"
+      "src": "img/projecten/pagina/gym-1.jpg",
+      "alt": "De site om de pc-app te downloaden"
      },
      {
-      "todo": "De statistieken per spiergroep"
+      "src": "img/projecten/pagina/gym-2.jpg",
+      "alt": "Het 3D-lichaam dat toont welke spieren je trainde"
      },
      {
-      "todo": "De site op gsm"
+      "src": "img/projecten/pagina/gym-3.jpg",
+      "alt": "De site op gsm"
      }
     ],
     "links": [
@@ -113,13 +122,16 @@
     "leerde": "Ik leerde een idee uitwerken tot iets dat mensen meteen snappen, met een value proposition en een business model canvas. In de groep leerde ik taken verdelen en afspraken nakomen, en ook eerlijk zeggen wanneer iets niet lukte.",
     "fotos": [
      {
-      "todo": "Hoofdbeeld: de website"
+      "src": "img/projecten/pagina/fridge-1.jpg",
+      "alt": "De homepagina waar je producten toevoegt"
      },
      {
-      "todo": "De app"
+      "src": "img/projecten/pagina/fridge-2.jpg",
+      "alt": "Producten met een label dat toont wanneer ze vervallen"
      },
      {
-      "todo": "Het team of het concept"
+      "src": "img/projecten/pagina/fridge-3.jpg",
+      "alt": "De site op gsm"
      }
     ],
     "links": [
