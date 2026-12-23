@@ -150,7 +150,7 @@ def page(p, nxt):
     if fotos:
         beelden = f'<div class="shots">{ph(fotos[0], "big")}' + ''.join(ph(f, "small") for f in fotos[1:3]) + '</div>'
     link = pg.get('links', [])
-    first = (f'<a class="btn pri" href="{e(link[0]["url"])}" target="_blank" rel="noopener">{e(link[0]["label"])}</a>' if link else '')
+    first = go_link(link[0]["url"], link[0]["label"]) if link else ''
     rest = ''.join(f'<a class="btn" href="{e(l["url"])}" target="_blank" rel="noopener">{e(l["label"])}</a>' for l in link[1:])
     desc = pg['intro'].split('. ')[0].rstrip('.') + '.'
     return f"""<!DOCTYPE html>

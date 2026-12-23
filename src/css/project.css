@@ -78,3 +78,14 @@ li.todo span{padding:0 var(--space-0-5);border-radius:var(--radius-xs);backgroun
 /* in de gsm van het portfolio: geen scrollbalk */
 html.gsm,html.gsm body{scrollbar-width:none}
 html.gsm::-webkit-scrollbar,html.gsm body::-webkit-scrollbar{display:none}
+
+.go{position:relative;display:inline-flex;align-items:center;height:var(--size-control);padding:0 var(--space-2-5) 0 var(--size-go-label);border-radius:var(--radius-pill);color:var(--color-text);font:500 var(--font-size-base) var(--font-body);text-decoration:none;cursor:pointer;white-space:nowrap;isolation:isolate;border:0;background:none}
+.go i{position:absolute;left:0;top:0;bottom:0;width:var(--size-control);border-radius:var(--radius-pill);background:var(--color-accent);transition:width .5s var(--ease-standard);z-index:-1}
+.go i svg{position:absolute;left:var(--size-icon-inset);top:50%;transform:translateY(-50%);color:var(--color-text-inverse)}
+.go span{transition:color .3s .1s}
+.go:hover i,.go:focus-visible i{width:100%}
+.go:hover span,.go:focus-visible span{color:var(--color-text-inverse)}
+.go:disabled,.go[aria-busy=true]{cursor:progress}
+.go:disabled i{background:var(--color-text-muted)}
+.go:disabled:hover i{width:var(--size-control)}
+.go:disabled:hover span{color:var(--color-text)}
