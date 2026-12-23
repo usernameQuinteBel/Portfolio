@@ -5,6 +5,7 @@ declare(strict_types=1);
 
 const TO          = 'quintebelmans@gmail.com';
 const MAX_PER_DAY = 10; // berichten per bezoeker per dag
+const FROM        = 'no-reply@quintedev.be'; // afzender op je eigen domein, anders komt de mail in spam
 
 $wantsJson = str_contains($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json');
 
@@ -42,17 +43,16 @@ $now  = time();
 $hits = is_file($file) ? array_filter(array_map('intval', explode(',', (string)file_get_contents($file))), fn($t) => $now - $t < 86400) : [];
 if (count($hits) >= MAX_PER_DAY) answer(429, ['ok' => false, 'message' => 'Je stuurde vandaag al veel berichten. Mail rechtstreeks naar ' . TO . '.'], '/contact#fout');
 
-$host    = preg_replace('/[^a-z0-9.-]/i', '', $_SERVER['HTTP_HOST'] ?? 'localhost');
 $schoon  = fn(string $s) => str_replace(["\r", "\n"], ' ', $s);
 $onder   = 'Portfolio: bericht van ' . $schoon($naam);
 $tekst   = "Naam: $naam\nE-mail: $email\n\n$bericht\n";
 $headers = implode("\r\n", [
-  'From: Portfolio <no-reply@' . $host . '>',
+  'From: Portfolio <' . FROM . '>',
   'Reply-To: ' . $schoon($naam) . ' <' . $email . '>',
   'Content-Type: text/plain; charset=utf-8',
 ]);
 
-if (!mail(TO, '=?UTF-8?B?' . base64_encode($onder) . '?=', $tekst, $headers)) {
+if (!mail(TO, '=?UTF-8?B?' . base64_encode($onder) . '?=', $tekst, $headers, '-f' . FROM)) {
   answer(502, ['ok' => false, 'message' => 'Versturen lukte niet. Probeer het opnieuw of mail naar ' . TO . '.'], '/contact#fout');
 }
 $hits[] = $now;
