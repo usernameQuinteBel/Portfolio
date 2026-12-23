@@ -89,3 +89,4 @@ html.gsm::-webkit-scrollbar,html.gsm body::-webkit-scrollbar{display:none}
 .go:disabled i{background:var(--color-text-muted)}
 .go:disabled:hover i{width:var(--size-control)}
 .go:disabled:hover span{color:var(--color-text)}
+@media(min-width:64em){.pp h1{font-size:var(--font-size-project-title-l)}}
