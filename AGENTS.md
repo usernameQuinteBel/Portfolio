@@ -40,13 +40,14 @@ Voor je iets oplevert, controleer je:
 4. Zonder JavaScript staan alle pagina's onder elkaar en is de tekst leesbaar.
 5. De console blijft leeg.
 
-Online zetten: upload `index.html`, `404.html`, `.htaccess`, `css/`, `img/`, `project/`, `api/` (zonder `config.php` als die er al staat), `london-bridge/` (doorverwijzing) en `wereld/`. `src/` hoeft niet online.
+Online zetten op Combell: upload `index.html`, `404.html`, `.htaccess`, `css/`, `img/`, `project/`, `api/` (zonder `config.php` als die er al staat), `london-bridge/` (doorverwijzing) en `wereld/`. `src/` hoeft niet online.
 
 ## Design system gebruiken
 
 - Gebruik altijd een token uit `tokens.css`. Bestaat het niet, voeg het daar toe met een naam die zegt **waarvoor** het dient (`--color-error`, `--size-control`), niet hoe het eruitziet (`--red`, `--48`).
 - Portfoliotokens: `--color-*`, `--font-*`, `--font-size-*`, `--space-*`, `--size-*`, `--radius-*`, `--shadow-*`, `--move-*`, `--ease-*`.
 - De Mac en de games hebben een eigen palet en maatschaal (`--mac-*`, `--chess-*`, `--bw-*`): ze bootsen macOS en een game na op een vast virtueel scherm van 1280 × 800. Gebruik die nooit in het portfolio, en portfoliotokens nooit in de Mac.
+- Kleine pictogrammen en tekeningen in SVG binnen `src/parts/*.js` (app-iconen, schaakstukken) zijn illustraties en houden hun eigen kleuren. Alles wat stijl is (achtergrond, marge, lettergrootte) gaat via een token, ook in een `style`-attribuut in JavaScript.
 - Breakpoints schrijf je in `em` in de media query zelf (custom properties werken daar niet). Gebruik de bestaande uit de kop van `site.css`.
 - Kleur volgt 60 · 30 · 10: wit (`--color-bg`), inkt (`--color-text`), indigo (`--color-accent`) alleen voor wat klikbaar of actief is.
 - Syne (`--font-display`) alleen voor paginatitels met klasse `.big`. Al de rest is Inter (`--font-body`).

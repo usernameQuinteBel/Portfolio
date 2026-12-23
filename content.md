@@ -70,18 +70,15 @@ Zin "Mail me gerust." met e-mailadres, snelle links (GitHub, LinkedIn, e-mail) e
 
 | Wat | Van wie | Tot dan |
 |---|---|---|
-| CV als PDF (`cv.pdf`) | Quinte | De knoppen tonen een melding dat de PDF later komt. |
-| Teksten en foto's op de projectpagina's (gemarkeerd als "Nog aan te vullen" en "Foto volgt") | Quinte | Gele markering op de pagina; invullen in `src/content/site.json`. |
-| Persoonlijke zin per project over een keuze of probleem | Quinte | Projectteksten blijven kort en feitelijk. |
-| Jaartal van London Bridge | Quinte | "1ste jaar" |
+| Foto van London Bridge tijdens het bouwen | Groep IoT | De projectpagina toont drie beelden uit de video. |
 | Gemini-sleutel op de server (`api/config.php`) | Quinte | De chat in de Mac toont een melding. |
 
 ## Bronnen
 
 | Wat | Bron |
 |---|---|
-| Foto van Quinte, projectfoto's en screenshots | Eigen werk |
-| Video London Bridge | YouTube-kanaal "viske" (groepsproject; nog bevestigen wie de video maakte) |
+| Foto van Quinte, CV, projectfoto's en screenshots van de projectsites | Eigen werk |
+| Video London Bridge en de beelden op de projectpagina | Video op YouTube-kanaal "viske" (groepsproject IoT Essentials, 1ste jaar); stilstaande beelden eruit genomen |
 | Foto London Bridge | Eigen foto, groepsproject |
 | Lettertypes Inter en Syne | Google Fonts, SIL Open Font License |
 | Navigatielijn | Idee "Magic Line" van CSS-Tricks, zelf nagebouwd |

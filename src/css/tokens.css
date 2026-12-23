@@ -571,6 +571,18 @@
   --chess-size-330:330px;
   --chess-size-560:560px;
   --chess-size-999:999px;
+  /* Mac: achtergronden (Instellingen > Bureaublad) */
+  --mac-wall-waaier:linear-gradient(135deg,#2E5BE0,#9B6BF2 45%,#FF9B52 80%,#FFD39A);
+  --mac-wall-indigo:radial-gradient(120% 90% at 20% 10%,#7C7CFF 0%,#4B3FD8 38%,#1E1A6B 100%);
+  --mac-wall-zonsondergang:linear-gradient(160deg,#FFB36B 0%,#F0607A 45%,#5A3FA8 100%);
+  --mac-wall-mint:radial-gradient(110% 90% at 80% 0%,#C8FFE9 0%,#4FD1A5 40%,#0F6E64 100%);
+  --mac-wall-nacht:radial-gradient(120% 100% at 50% 0%,#3A3F5C 0%,#16182A 60%,#07080F 100%);
+  --mac-wall-zand:linear-gradient(170deg,#F7EBDD 0%,#E9CBA8 50%,#B98A64 100%);
+  /* Schaken: wie aan zet is, schaduw onder de stukken, titel in een venster */
+  --chess-color-turn-white:#F3F3F3;
+  --chess-color-turn-black:#222222;
+  --chess-filter-piece:drop-shadow(0 1.2px .8px rgba(0,0,0,.28));
+  --chess-font-size-modal:19px;
 }
 
 /* ---------- Blokwereld: palet en maatschaal (Minecraft-achtige interface) ---------- */
