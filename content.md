@@ -28,7 +28,7 @@ Aparte pagina's in plaats van een one-pager: elke pagina heeft één taak, en ee
 ### Home
 | Sectie | Doel | Voor wie | Kernboodschap |
 |---|---|---|---|
-| Hero (naam, zin, foto) | Herkenning en eerste indruk | Iedereen | "Ik ontwerp en bouw websites, apps en games, van idee tot werkende versie." |
+| Hero (naam, zin, foto) | Herkenning en eerste indruk | Iedereen | "Ik ontwerp en bouw websites, apps en games, van het eerste idee tot de werkende versie." |
 | Uitgelicht | Meteen echte projecten tonen | Bezoekers met weinig tijd | Een demo: het project sluit zoals in macOS, je ziet even het bureaublad en het volgende project opent. Boven de laptop staat "Bedien het scherm zelf". |
 | Verborgen Mac (easter egg) | Tonen dat ik graag dingen uitprobeer en bouw | Nieuwsgierige bezoekers | Wie de rode knop vindt, krijgt een werkende computer met apps. Subtiele hint: de verkeerslichten lichten af en toe op. |
 

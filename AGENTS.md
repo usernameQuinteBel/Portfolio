@@ -36,7 +36,7 @@ python -m http.server     # open http://localhost:8000
 Voor je iets oplevert, controleer je:
 1. 320 px, 390 px en 1440 px breed: geen horizontale scrollbalk.
 2. Alles met Tab bereikbaar, met zichtbare focus. Enter opent, Escape sluit.
-3. Zoeken naar `#`, `px` en `rem` in `src/css/site.css`, `mac.css`, `chess.css` en `world.css` geeft niets. Alleen `tokens.css` bevat waarden.
+3. Zoeken naar `#`, `px` en `rem` in `src/css/site.css`, `project.css`, `mac.css`, `chess.css` en `world.css` geeft niets. Alleen `tokens.css` bevat waarden.
 4. Zonder JavaScript staan alle pagina's onder elkaar en is de tekst leesbaar.
 5. De console blijft leeg.
 
@@ -56,7 +56,7 @@ Online zetten op Combell: upload `index.html`, `404.html`, `.htaccess`, `css/`, 
 
 | Component | Klasse | Wanneer |
 |---|---|---|
-| Hoofdactie | `.go` (pijl in cirkel) | Eén per scherm: "Bekijk project", "Verstuur bericht". |
+| Hoofdactie | `.go` (pijl in cirkel) | Eén per scherm: "Bekijk project", "Verstuur bericht", "Open de site". |
 | Knop | `.btn`, `.btn.pri` | Secundaire acties naast elkaar (CV downloaden / openen). |
 | Tekstlink | `.ul` | Links in lopende tekst en de footer. |
 | Projectrij | `.item` in `#projList` | Gegenereerd uit `site.json`. |
@@ -76,7 +76,7 @@ Elke nieuwe component krijgt in `site.css` alle statussen: hover, focus-visible,
 
 ## Nieuwe inhoud toevoegen
 
-- **Project:** voeg het toe in `src/content/site.json` (met `slug` en een `pagina`-blok; schrijf `TODO:` voor wat nog ontbreekt, dat wordt geel gemarkeerd), zet een thumbnail in `img/projecten/<id>.jpg` (640 × 400), een kleur `--color-project-<id>` in `tokens.css` en een icoon in `IC` in `devices.js`. Het project moet een werkende link hebben.
+- **Project:** voeg het toe in `src/content/site.json` (met `slug` en een `pagina`-blok; schrijf `TODO:` voor wat nog ontbreekt, dat wordt geel gemarkeerd), zet een thumbnail in `img/projecten/<id>.jpg` (640 × 400) en voeg die toe aan `SHOTS` in `site.html`, een kleur `--color-project-<id>` in `tokens.css` en een icoon in `IC` in `devices.js`. Het project moet een werkende link hebben.
 - **Pagina:** een `<section class="page" data-page="...">` in `site.html`, de naam in `PAGES` en `PATHS`, een regel in `.htaccess`, en een rij in de sitemap van `content.md`.
 
 ## Techniek die je moet kennen
@@ -90,6 +90,6 @@ Elke nieuwe component krijgt in `site.css` alle statussen: hover, focus-visible,
 
 - `index.html` of `css/` met de hand aanpassen.
 - Sleutels in code, chat of git. `api/config.php` staat in `.gitignore`.
-- De stage of BelCoo vermelden op de site.
+- Mijn stage of bedrijven waarvoor ik werk vermelden op de site.
 - Pill-tags, labels boven titels, emoji's, gradient-titels of andere patronen uit `UNSLOP.md`.
 - De avatar in de Mac vervangen: die blijft "QB".
