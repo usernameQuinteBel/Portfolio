@@ -144,7 +144,7 @@ def page(p, nxt):
         if f.get('src'):
             w, h = (1264, 711) if cls == 'big' else (1200, 900)
             load = '' if cls == 'big' else ' loading="lazy"'
-            return f'<figure class="{cls}"><img src="{up}{e(f["src"])}" alt="{e(f["alt"])}" width="{w}" height="{h}"{load}><figcaption>{e(f["alt"])}</figcaption></figure>'
+            return f'<figure class="{cls}"><img src="{up}{e(f["src"])}" alt="{e(f["alt"])}" width="{w}" height="{h}"{load}></figure>'
         return f'<figure class="{cls}"><div class="empty">Foto volgt</div><figcaption>{e(f["todo"])}</figcaption></figure>'
     beelden = ''
     if fotos:

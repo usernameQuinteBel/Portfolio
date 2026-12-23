@@ -179,7 +179,7 @@ img{display:block;max-width:100%}
 .a4 h3{font-size:1.15em;margin:1.6em 0 .5em;padding-bottom:.3em;border-bottom:var(--border-width) solid var(--color-border);color:var(--color-accent)}
 .a4 dl{display:grid;grid-template-columns:8em 1fr;gap:.35em 1em;margin:0}
 .a4 dt{color:var(--color-text-muted)}.a4 dd{margin:0}
-.side{position:sticky;top:var(--size-sticky-top);display:flex;flex-direction:column;gap:var(--space-5)}
+.side{display:flex;flex-direction:column;gap:var(--space-5)}
 .act{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-2)}
 .facts{background:var(--color-bg-subtle);border-radius:var(--radius-xl);padding:var(--space-4)}
 .facts h3{margin-bottom:var(--space-2)}
@@ -209,7 +209,6 @@ form .go{justify-self:start;margin-top:var(--space-1)}
 form .note:not(:empty){padding:var(--space-1-5) var(--space-2);border-radius:var(--radius-l);background:var(--color-bg-subtle)}
 form .note.ok{background:var(--color-success-bg);color:var(--color-success)}
 form .note.bad{background:var(--color-error-bg);color:var(--color-error)}
-.quick{position:sticky;top:var(--size-sticky-top)}
 .quick h2{margin-bottom:var(--space-1)}
 .more-links{margin-top:var(--space-7);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-3)}
 .more-links a{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--space-2);padding:var(--space-4);border-radius:var(--radius-xl);background:var(--color-bg-subtle);text-decoration:none;transition:background-color .3s,color .3s}
