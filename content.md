@@ -70,7 +70,6 @@ Zin "Mail me gerust." met e-mailadres, snelle links (GitHub, LinkedIn, e-mail) e
 
 | Wat | Van wie | Tot dan |
 |---|---|---|
-| Foto van London Bridge tijdens het bouwen | Groep IoT | De projectpagina toont drie beelden uit de video. |
 | Gemini-sleutel op de server (`api/config.php`) | Quinte | De chat in de Mac toont een melding. |
 
 ## Bronnen
