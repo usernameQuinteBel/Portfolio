@@ -11,6 +11,7 @@
   --color-text:#1C1E26;
   --color-text-muted:#4E535E;
   --color-text-subtle:#686D77;
+  --color-text-dim:var(--color-text-subtle);
   --color-text-inverse:#FFFFFF;
   --color-text-inverse-muted:#D5D8E8;
   --color-accent:#33395C;
@@ -45,6 +46,7 @@
   --font-size-h2:clamp(28px,3vw,40px);
   --font-size-project:clamp(26px,3vw,40px);
   --font-size-words:clamp(30px,3.9vw,56px);
+  --font-size-skill-group:clamp(28px,4.2vw,52px);
   --font-size-year:clamp(40px,4vw,56px);
   --font-size-title:clamp(44px,6cqi,96px);
   --font-size-title-narrow:clamp(44px,13cqi,96px);
@@ -133,6 +135,8 @@
   --blur-reveal:8px;
   --blur-word:6px;
   --move-reveal:20px;
+  --move-skill:20px;
+  --duration-skill:.45s;
   --move-word:12px;
   --move-shift:12px;
   --move-lift:6px;

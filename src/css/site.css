@@ -139,13 +139,19 @@ img{display:block;max-width:100%}
 .bio{max-width:var(--size-article);display:grid;gap:var(--space-3)}
 .bio p{font-size:var(--font-size-lead);line-height:1.6;color:var(--color-text-muted);max-width:62ch}
 .bio p:first-child{color:var(--color-text)}
-/* skills: per onderwerp een kop met een bulletlijst, in kolommen naast elkaar */
-.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(var(--size-vak-col),calc((100% - 2 * var(--space-2)) / 3))),1fr));gap:var(--space-2)}
-.theme{background:var(--color-bg-subtle);border-radius:var(--radius-l);padding:var(--space-4)}
-.theme h3{font-size:var(--font-size-l);font-weight:600;color:var(--color-accent);line-height:var(--line-height-body);margin:0 0 var(--space-1-5)}
-.theme ul{margin:0;padding:0;list-style:none}
-.theme li{position:relative;padding:var(--space-0-5) 0 var(--space-0-5) var(--space-3);color:var(--color-text-muted)}
-.theme li::before{content:"";position:absolute;left:0;top:calc(var(--space-0-5) + .5lh - var(--size-bullet) / 2);width:var(--size-bullet);height:var(--size-bullet);border-radius:50%;background:var(--color-accent)}
+/* skills: per onderwerp een rij, het onderwerp groot links en de skills ernaast; bij hover licht die rij op */
+.skrows{margin:0;padding:0;list-style:none;border-top:var(--border-width) solid var(--color-border)}
+.skrow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:var(--space-1-5) var(--space-5);padding:var(--space-4) 0;border-bottom:var(--border-width) solid var(--color-border)}
+.skrow h3{margin:0;font-size:var(--font-size-skill-group);font-weight:600;letter-spacing:-.035em;line-height:1.05;transition:color var(--duration-skill) var(--ease-out),transform var(--duration-skill) var(--ease-out)}
+.skrow ul{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-4);margin:0;padding:0;list-style:none}
+.skrow li{font-size:var(--font-size-l);color:var(--color-text-muted);transition:color var(--duration-skill) var(--ease-out)}
+@media (hover:hover) and (min-width:56.3125em){
+  .skrows:hover .skrow:not(:hover) h3,.skrows:hover .skrow:not(:hover) li{color:var(--color-text-dim)}
+  .skrow:hover h3{color:var(--color-accent);transform:translateX(var(--move-skill))}
+  .skrow:hover li{color:var(--color-text)}
+}
+@media (max-width:56.25em){.skrow{grid-template-columns:1fr;padding:var(--space-3) 0}.skrow ul{gap:var(--space-0-75) var(--space-2-5)}.skrow li{font-size:var(--font-size-base);color:var(--color-text)}}
+@media (prefers-reduced-motion:reduce){.skrow h3,.skrow li{transition:none}.skrow:hover h3{transform:none}}
 .vak{columns:3 var(--size-vak-col);column-gap:var(--space-5);margin:0;padding:0;list-style:none;font-size:var(--font-size-l);font-weight:500}
 .vak li{position:relative;break-inside:avoid;padding:var(--space-1-5) 0 var(--space-1-5) var(--space-3);border-bottom:var(--border-width) solid var(--color-border)}
 .vak li::before{content:"";position:absolute;left:0;top:calc(var(--space-1-5) + .5lh - var(--size-bullet) / 2);width:var(--size-bullet);height:var(--size-bullet);border-radius:50%;background:var(--color-accent)}

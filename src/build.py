@@ -82,8 +82,8 @@ s = (here / 'site.html').read_text(encoding='utf-8')
 s = fill(s, '<div class="info" id="homeInfo" tabindex="-1"', info(ps[0]))
 s = fill(s, '<div class="info" id="projInfo"', info(ps[0]))
 s = fill(s, '<div class="list reveal" id="projList"', proj_list(ps))
-s = fill(s, '<div class="themes reveal" id="skills"', ''.join(
-    f'<div class="theme"><h3>{e(t["thema"])}</h3><ul>' + ''.join(f'<li>{e(v)}</li>' for v in t['items']) + '</ul></div>'
+s = fill(s, '<ul class="skrows reveal" id="skills"', ''.join(
+    f'<li class="skrow"><h3>{e(t["thema"])}</h3><ul>' + ''.join(f'<li>{e(v)}</li>' for v in t['items']) + '</ul></li>'
     for t in data['skills']))
 s = fill(s, '<div class="bio reveal" id="bio"', ''.join(f'<p>{e(x)}</p>' for x in data['overmij']))
 # soft skills als woordwolk: vaste afwisseling van groottes (1 = klein, 4 = groot), zodat het geen rij wordt
