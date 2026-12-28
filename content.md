@@ -70,7 +70,7 @@ Zin "Mail me gerust." met e-mailadres, snelle links (GitHub, LinkedIn, e-mail) e
 
 | Wat | Van wie | Tot dan |
 |---|---|---|
-| Gemini-sleutel op de server (`api/config.php`) | Quinte | De chat in de Mac toont een melding. |
+| Resultaat van de gebruikerstest (vraag 4 in `ontwerpverslag.md`) | Quinte, met een of twee testers | Die vraag staat als "nog in te vullen" in het verslag. |
 
 ## Bronnen
 
