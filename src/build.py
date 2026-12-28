@@ -102,6 +102,13 @@ s = (s.replace('{{DATA}}', json.dumps(data, ensure_ascii=False))
       .replace('{{FIREBASE}}', (parts / 'firebase-config.js').read_text(encoding='utf-8'))
       .replace('{{WORLDJS}}', (parts / 'world.js').read_text(encoding='utf-8'))
       .replace('{{CHESSJS}}', (parts / 'chess.js').read_text(encoding='utf-8')))
+# versie achter elk css-bestand, zodat browsers na een update meteen de nieuwe css laden
+import hashlib
+def ver(name):
+    return hashlib.md5((here / 'css' / name).read_bytes()).hexdigest()[:8]
+def bust(html):
+    return re.sub(r'(href="(?:\.\./|/)*css/)([\w-]+\.css)"', lambda m: f'{m.group(1)}{m.group(2)}?v={ver(m.group(2))}"', html)
+s = bust(s)
 (root / 'index.html').write_text(s, encoding='utf-8')
 
 css_src = here / 'css'
@@ -191,5 +198,5 @@ for i, p in enumerate(ps):
     nxt = ps[(i + 1) % len(ps)]
     out = root / 'project' / p['slug']
     out.mkdir(parents=True, exist_ok=True)
-    (out / 'index.html').write_text(page(p, nxt), encoding='utf-8')
+    (out / 'index.html').write_text(bust(page(p, nxt)), encoding='utf-8')
 print('projectpagina\'s gebouwd:', ', '.join(p['slug'] for p in ps if p.get('pagina')))

@@ -26,8 +26,8 @@ RewriteRule ^(src|\.git)(/|$) - [R=404,L]
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Content-Security-Policy "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
-  # HTML altijd opnieuw controleren, zodat bezoekers meteen de nieuwste versie zien
-  <FilesMatch "\.(html|php)$">
+  # HTML, CSS en JS altijd opnieuw controleren, zodat bezoekers meteen de nieuwste versie zien
+  <FilesMatch "\.(html|php|css|js)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
