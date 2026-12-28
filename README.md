@@ -19,7 +19,3 @@ Mijn portfolio voor het vak UI/UX. Live op **[quintedev.be](https://quintedev.be
 - `src/` is de bron: pagina's (`site.html`), inhoud (`content/site.json`) en het design system (`css/tokens.css`).
 - `python src/build.py` bouwt daaruit `index.html`, `css/` en de projectpagina's in `project/`.
 - `api/` bevat het contactformulier en de AI-chat (PHP). De sleutel voor de chat staat op de server, niet in deze repo.
-
-## Online zetten
-
-De site draait op Combell. Upload alles behalve `src/` en de `.md`-bestanden naar `www`. Meer uitleg staat in [`AGENTS.md`](AGENTS.md).
