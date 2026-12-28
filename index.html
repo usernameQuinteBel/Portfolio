@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/tokens.css?v=3a6daca7">
-<link rel="stylesheet" href="css/site.css?v=11c56e94">
+<link rel="stylesheet" href="css/site.css?v=7120ae4b">
 <link rel="stylesheet" href="css/mac.css?v=ef9589cc">
 <link rel="stylesheet" href="css/chess.css?v=e385314f">
 <link rel="stylesheet" href="css/world.css?v=49465747">
@@ -3059,11 +3059,17 @@ document.getElementById('projList').addEventListener('click',e=>{const b=e.targe
 if(!document.querySelector('#track article'))document.getElementById('track').insertAdjacentHTML('beforeend',TRK.map((t,i)=>`<article class="${i===TRK.length-1?'now':''}"><time>${esc(t[0])}</time><div><h3>${esc(t[1])}</h3><p>${esc(t[2])}</p></div></article>`).join(''));
 const hz=document.getElementById('hz'),track=document.getElementById('track'),rail=document.getElementById('rail'),arts=[...track.querySelectorAll('article')];
 /* lengte = tot de laatste kaart (nu) helemaal in beeld staat, met dezelfde marge als links */
-const sizeHz=()=>{const l=arts[arts.length-1],pad=parseFloat(getComputedStyle(track).paddingRight)||0,len=Math.max(0,track.offsetLeft+l.offsetLeft+l.offsetWidth+pad-track.parentElement.clientWidth);hz.style.setProperty('--len',len+'px');track.querySelector('.rail').style.width=(l.offsetLeft+38)+'px';return len};
+/* op gsm staat het traject onder elkaar: geen horizontale scroll, de lijn loopt naar beneden */
+const VERT=matchMedia('(max-width:56.25em)');
+const dotY=a=>a.offsetTop+(parseFloat(getComputedStyle(a,'::before').top)||0)+(parseFloat(getComputedStyle(a,'::before').height)||0)/2;
+const sizeHz=()=>{if(VERT.matches){hz.style.setProperty('--len','0px');const rl=track.querySelector('.rail');rl.style.width='';rl.style.height=dotY(arts[arts.length-1])+'px';return 0}
+  track.querySelector('.rail').style.height='';const l=arts[arts.length-1],pad=parseFloat(getComputedStyle(track).paddingRight)||0,len=Math.max(0,track.offsetLeft+l.offsetLeft+l.offsetWidth+pad-track.parentElement.clientWidth);hz.style.setProperty('--len',len+'px');track.querySelector('.rail').style.width=(l.offsetLeft+38)+'px';return len};
 let hzLen=0;
 const onScroll=()=>{
   document.getElementById('top').classList.toggle('sc',scrollY>8);
   if(!hz.offsetParent)return;
+  if(VERT.matches){track.style.transform='';const mid=innerHeight*.6-track.getBoundingClientRect().top,last=dotY(arts[arts.length-1]);
+    rail.style.setProperty('--done',Math.max(0,Math.min(last,mid))+'px');arts.forEach((a,i)=>a.classList.toggle('past',i<arts.length-1&&dotY(a)<=mid));return}
   const r=hz.getBoundingClientRect(),total=hz.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,(72-r.top)/Math.max(1,total)));
   const x=p*hzLen;track.style.transform=`translateX(${-x}px)`;
   const last=arts[arts.length-1].offsetLeft+38,mid=x+track.parentElement.clientWidth*.6;
@@ -3072,6 +3078,7 @@ const onScroll=()=>{
 };
 window.addEventListener('scroll',onScroll,{passive:true});
 window.addEventListener('resize',()=>{hzLen=sizeHz();onScroll();placeLine()});
+VERT.addEventListener('change',()=>{hzLen=sizeHz();onScroll()});
 
 
 

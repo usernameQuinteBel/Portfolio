@@ -130,6 +130,18 @@ img{display:block;max-width:100%}
 .hz article.now{background:var(--color-accent);color:var(--color-text-inverse)}
 .hz article.now time{color:var(--color-text-inverse)}
 .hz article.now p{color:var(--color-text-inverse-muted)}
+/* op gsm: het traject onder elkaar, met de lijn links die meeloopt met het scrollen */
+@media (max-width:56.25em){
+  .hz{height:auto}
+  .hz .pin{position:static;height:auto;display:block;overflow:visible}
+  .hz .track{flex-direction:column;padding:0 0 0 var(--space-5)}
+  .hz .rail{left:var(--space-2);right:auto;top:0;width:var(--border-width-strong)}
+  .hz .rail i{width:100%;height:var(--done,0%);transition:height .2s linear}
+  .hz article{flex:none;min-height:0}
+  .hz article::before{left:calc(var(--space-2) - var(--space-5) + var(--border-width-strong) / 2 - var(--size-dot) / 2);top:calc(var(--space-4) + var(--size-dot) / 2)}
+  .hz article.now::before{left:calc(var(--space-2) - var(--space-5) + var(--border-width-strong) / 2 - var(--size-dot-now) / 2);top:calc(var(--space-4) + var(--size-dot) - var(--size-dot-now) / 2)}
+  .hz article:hover{transform:none}
+}
 
 /* ---------- grote woorden (vakken en soft skills) ---------- */
 .words{display:flex;flex-wrap:wrap;gap:var(--space-0-5) var(--space-4);font-size:var(--font-size-words);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin:0;padding:0;list-style:none}
