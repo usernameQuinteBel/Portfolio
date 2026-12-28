@@ -20,7 +20,7 @@ Werkafspraken voor wie aan dit portfolio werkt: ik, of een AI-tool. Lees eerst `
 | `src/css/chess.css`, `src/css/world.css` | De twee games in de Mac. |
 | `src/parts/*.js` | `macos.js` (systeem en apps), `devices.js` (laptop, gsm, vensters), `chess.js`, `world.js`. |
 | `src/build.py` | Bouwt `index.html` en kopieert `src/css` naar `css/`. |
-| `api/chat.php` | Proxy voor de AI-chat. De Gemini-sleutel staat in `config.php` (nooit in git). |
+| `api/chat.php` | Proxy voor de AI-chat. De Gemini-sleutel staat op Combell in `qb-private/config.php`, een map naast `www` en buiten de site (nooit in git). |
 | `api/contact.php` | Verstuurt het contactformulier per mail. Werkt met én zonder JavaScript. |
 | `project/<slug>/` | **Gebouwd** uit `site.json` (`pagina`-veld) door `build.py`. Stijl in `src/css/project.css`. |
 | `.htaccess` | Nette URL's (`/projecten`, ...), eigen `404.html`, `src/` en `.md` afgeschermd. |
@@ -40,9 +40,11 @@ Voor je iets oplevert, controleer je:
 4. Zonder JavaScript staan alle pagina's onder elkaar en is de tekst leesbaar.
 5. De console blijft leeg.
 
-Online zetten op Combell: upload `index.html`, `404.html`, `.htaccess`, `css/`, `img/`, `project/`, `api/` (zonder `config.php` als die er al staat), `london-bridge/` (doorverwijzing) en `wereld/`. `src/` hoeft niet online.
+Online zetten op Combell: maak `www` leeg (laat `qb-private` staan) en upload `index.html`, `404.html`, `.htaccess`, `cv.pdf`, `css/`, `img/`, `project/`, `api/`, `london-bridge/` (doorverwijzing) en `wereld/`. `src/` en de `.md`-bestanden hoeven niet online. Druk daarna Ctrl+F5: de CSS heeft een versienummer, dus de nieuwe stijl laadt meteen.
 
 ## Design system gebruiken
+
+- Dezelfde kleuren, tekststijlen en componenten staan in Figma: https://www.figma.com/design/nSkAbFsP5E44UKXTVg93TN. Pas je een token aan, pas het daar ook aan.
 
 - Gebruik altijd een token uit `tokens.css`. Bestaat het niet, voeg het daar toe met een naam die zegt **waarvoor** het dient (`--color-error`, `--size-control`), niet hoe het eruitziet (`--red`, `--48`).
 - Portfoliotokens: `--color-*`, `--font-*`, `--font-size-*`, `--space-*`, `--size-*`, `--radius-*`, `--shadow-*`, `--move-*`, `--ease-*`.
@@ -62,6 +64,10 @@ Online zetten op Combell: upload `index.html`, `404.html`, `.htaccess`, `css/`, 
 | Projectrij | `.item` in `#projList` | Gegenereerd uit `site.json`. |
 | Formulierveld | `label > input` + `.err` | Elk veld heeft een `.err` met id en `aria-describedby`. |
 | Melding | `.note`, `.note.ok`, `.note.bad` | Status na een actie, met `role="status"`. |
+| Menu | `.top nav` + `.menu-btn` | Desktop: menu in de balk met schuivende lijn. Gsm (≤ 37.5em): drie streepjes die het menu over de pagina openen, rijen met dunne lijn en pijltje. Esc of een link sluit het; de pagina erachter is dan `inert`. |
+| Skillrij | `.skrow` in `#skills` | Onderwerp groot links, alle skills rechts, nooit verstopt. Bij hover licht de rij op. |
+| Trajectkaart | `article` in `#track` | Desktop: zijwaarts scrollen. Gsm: onder elkaar met een lijn links. De huidige stap is `.now` (indigo). |
+| Soft skill | `.cloud .c1` tot `.c4` | Woordwolk in vier groottes; alleen `.c4` krijgt de accentkleur. |
 
 Elke nieuwe component krijgt in `site.css` alle statussen: hover, focus-visible, disabled en, als het een veld is, `[aria-invalid=true]`. Klikzones zijn minstens `--size-target`.
 

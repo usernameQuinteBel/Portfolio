@@ -3127,7 +3127,7 @@ nav.addEventListener('focusin',e=>{const a=e.target.closest('a');if(a)lineTo(a)}
 nav.addEventListener('mouseleave',placeLine);nav.addEventListener('focusout',placeLine);
 /* hamburgermenu op gsm: het menu opent over de pagina, Esc of een link sluit het */
 const menuBtn=document.getElementById('menuBtn'),topBar=document.getElementById('top'),MOB=matchMedia('(max-width:37.5em)');
-const setMenu=open=>{topBar.classList.toggle('open',open);menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');document.documentElement.classList.toggle('menu-open',open);try{if(lenis){open?lenis.stop():lenis.start()}}catch(e){}if(open)nav.querySelector('a').focus()};
+const setMenu=open=>{topBar.classList.toggle('open',open);menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');document.documentElement.classList.toggle('menu-open',open);document.querySelectorAll('#main,footer.ft').forEach(n=>n.inert=open);try{if(lenis){open?lenis.stop():lenis.start()}}catch(e){}if(open)nav.querySelector('a').focus()};
 menuBtn.addEventListener('click',()=>setMenu(!topBar.classList.contains('open')));
 nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&topBar.classList.contains('open')){setMenu(false);menuBtn.focus()}});

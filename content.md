@@ -46,8 +46,8 @@ Projecten: AUTE (klant, website voor het bedrijf van mijn ouders), QuinteDev Rad
 | Intro | Wie ik ben in twee zinnen | Iedereen | Ik doorloop graag het hele traject: concept, interface en logica. |
 | Traject | Mijn ongewone weg tonen | Bedrijven, docenten | Van bouwwetenschappen en elektronica naar apps. |
 | Wie ik ben | Korte tekst over mij (bouw naar IT, BMX, gym) | Docenten, bedrijven | Persoonlijk, geen opsomming. |
-| Skills | Alles wat ik op school leerde, per onderwerp | Docenten, bedrijven | Uit alle vakken van jaar 1 tot 3. |
-| Soft skills | Hoe ik werk | Bedrijven | Korte woorden, geen percentages. |
+| Skills | Alles wat ik op school leerde, per onderwerp | Docenten, bedrijven | Uit alle vakken van jaar 1 tot 3. Grote rijen per onderwerp, alle skills zichtbaar. |
+| Soft skills | Hoe ik werk | Bedrijven | Korte woorden in een woordwolk, geen percentages. |
 
 ### CV
 | Sectie | Doel | Voor wie | Kernboodschap |
@@ -62,6 +62,9 @@ Projecten: AUTE (klant, website voor het bedrijf van mijn ouders), QuinteDev Rad
 | Formulier | Bericht sturen (belangrijkste taak) | Iedereen | Drie velden, duidelijke fout- en succesmeldingen. |
 | Liever rechtstreeks? | Alternatief zonder formulier | Wie liever mailt | E-mail en GitHub. |
 | Verder kijken | Geen doodlopende weg | Iedereen | Links naar Projecten, CV en GitHub. |
+
+### Menu (elke pagina)
+Vijf pagina's in de balk. Op gsm achter een knop met drie streepjes, zodat de links groot genoeg zijn om aan te tikken.
 
 ### Footer (elke pagina)
 Zin "Mail me gerust." met e-mailadres, snelle links (GitHub, LinkedIn, e-mail) en een groot woordmerk.
