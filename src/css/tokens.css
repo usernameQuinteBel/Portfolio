@@ -136,6 +136,8 @@
   --blur-word:6px;
   --move-reveal:20px;
   --move-skill:20px;
+  --size-icon-menu:22px;
+  --icon-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 14 14 4M6 4h8v8' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3C/svg%3E");
   --duration-skill:.45s;
   --move-word:12px;
   --move-shift:12px;
